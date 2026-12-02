@@ -186,9 +186,9 @@ test('source scan scrollport selects live overflow before an empty inner auto wr
     scrollWidth: 360, clientWidth: 360 };
   const context = vm.createContext({ getComputedStyle: node => node.style, Object });
   vm.runInContext(`${code}\nglobalThis.pick = scanTargetFor;`, context);
-  assert.equal(context.pick([inner, outer]).node, outer);
+  assert.equal(context.pick([inner, outer], false).node, outer);
   inner.scrollHeight = 900;
-  assert.equal(context.pick([inner, outer]).node, inner,
+  assert.equal(context.pick([inner, outer], false).node, inner,
     'once the gallery itself overflows, scanning moves to its nearer nested scrollport');
 });
 
@@ -198,12 +198,24 @@ test('a nested auto scrollport is retained before it overflows and can reach its
     scrollWidth: 320, clientWidth: 320 };
   const context = vm.createContext({ getComputedStyle: node => node.style, Object });
   vm.runInContext(`${code}\nglobalThis.pick = scanTargetFor;`, context);
-  const initially = context.pick([nested]);
+  const initially = context.pick([nested], false);
   assert.equal(initially.node, nested);
   assert.equal(initially.horizontal, false);
   nested.scrollHeight = 1800;
-  assert.equal(context.pick([nested]).node, nested);
+  assert.equal(context.pick([nested], false).node, nested);
   assert.equal(nested.scrollHeight - nested.clientHeight > 0, true);
+});
+
+test('an expanding scroll wrapper does not intercept lazy scanning on a scrollable document', () => {
+  const code = viewerFunction('scanTargetFor').replace(/^\s{4}/gm, '');
+  const wrapper = { isConnected: true, style: { overflowY: 'scroll', overflowX: 'hidden' },
+    scrollHeight: 9000, clientHeight: 9000, scrollWidth: 800, clientWidth: 800 };
+  const context = vm.createContext({ getComputedStyle: node => node.style });
+  vm.runInContext(`${code}\nglobalThis.pick = scanTargetFor;`, context);
+  assert.equal(context.pick([wrapper], true).node, null);
+  assert.equal(context.pick([wrapper], false).node, wrapper);
+  wrapper.clientHeight = 741;
+  assert.equal(context.pick([wrapper], true).node, wrapper);
 });
 
 test('switching to a newly overflowing gallery scroller resets directional cursors and anchor basis', () => {
@@ -212,6 +224,7 @@ test('switching to a newly overflowing gallery scroller resets directional curso
     scrollWidth: 320, clientWidth: 320, scrollTop: 37 };
   const context = vm.createContext({
     getComputedStyle: node => node.style,
+    document: { scrollingElement: { scrollHeight: 2100 } }, innerHeight: 700,
     scrollCandidates: [nested], scanScroller: null, scanHorizontal: false,
     collection: { scope: nested },
     scanStates: { '-1': { cursor: 10 }, '1': { cursor: 20 } },
@@ -295,9 +308,9 @@ test('scroll target prefers a currently overflowing ancestor, then adopts a newl
     outer: { isConnected: true, style: { overflowY: 'auto', overflowX: 'hidden' }, scrollHeight: 1200, clientHeight: 600, scrollWidth: 300, clientWidth: 300 }
   });
   vm.runInContext(`${code}\nglobalThis.pick = scanTargetFor;`, context);
-  assert.equal(context.pick([context.inner, context.outer]).node, context.outer,
+  assert.equal(context.pick([context.inner, context.outer], false).node, context.outer,
     'do not select a non-overflowing inner auto wrapper over an active outer scrollport');
   context.inner.scrollHeight = 900;
-  assert.equal(context.pick([context.inner, context.outer]).node, context.inner,
+  assert.equal(context.pick([context.inner, context.outer], false).node, context.inner,
     'a newly overflowing inner gallery scrollport takes priority for subsequent scans');
 });

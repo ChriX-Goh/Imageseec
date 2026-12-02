@@ -306,7 +306,7 @@
         }
       }
     }
-    function scanTargetFor(candidates) {
+    function scanTargetFor(candidates, rootCanScroll = document.scrollingElement?.scrollHeight > innerHeight + 4) {
       const states = candidates.filter(node => node?.isConnected).map(node => {
         const style = getComputedStyle(node);
         const potentialX = /^(auto|scroll|overlay)$/.test(style.overflowX);
@@ -315,11 +315,10 @@
         const actualY = node.scrollHeight > node.clientHeight + 4 && (potentialY || style.overflowY === 'hidden');
         return { node, potentialX, potentialY, actualX, actualY };
       });
-      // Existing overflowing ancestors take priority over empty auto wrappers.
-      // If none overflow yet, retain the nearest potential scrollport so a
-      // gallery that grows after opening can trigger its own lazy loader.
+      // An unconstrained overflow wrapper can grow with the entire gallery.
+      // Use the document when it can scroll and no nested ancestor can move.
       const target = states.find(state => state.actualX || state.actualY) ||
-        states.find(state => state.potentialY || state.potentialX);
+        (!rootCanScroll && states.find(state => state.potentialY || state.potentialX));
       if (!target) return { node: null, horizontal: false };
       return { node: target.node, horizontal: target.actualX && !target.actualY ||
         !target.actualX && !target.actualY && !target.potentialY && target.potentialX };
@@ -1642,11 +1641,12 @@
         });
       })();
       if (overviewOpen && overviewScanDemandSatisfied(direction) && !hasPendingVisibleOrCache()) return { edge: false, demandSatisfied: true };
-      const first = slots[0]?.node || collection.scope, last = slots.at(-1)?.node || collection.scope;
+      const first = slots.find(slot => slot.node?.isConnected)?.node || collection.scope;
+      const lastSlot = slots.findLast(slot => slot.node?.isConnected)?.node;
+      const last = lastSlot || collection.scope;
       const lastBox = last.getBoundingClientRect();
       const low = Math.min(Math.max(0, maximum), Math.max(0, coordinate(first) - viewport * .25));
-      const scopeBox = collection.scope.getBoundingClientRect();
-      const end = slots.length ? coordinate(last) + (scanHorizontal ? lastBox.width : lastBox.height) : coordinate(collection.scope) + (scanHorizontal ? scopeBox.width : scopeBox.height);
+      const end = coordinate(last) + (scanHorizontal ? lastBox.width : lastBox.height);
       const high = Math.min(Math.max(0, maximum), Math.max(low, end - viewport * .25));
       const beforePosition = sourcePosition();
       const step = Math.max(200, viewport * .6);
@@ -1660,6 +1660,12 @@
           (direction < 0 ? candidate.position <= state.cursor + viewport * .65 : candidate.position >= state.cursor - viewport * .2))
         .sort((a, b) => direction * (a.position - b.position)).slice(0, 6) : [];
       if (targetedSlots.length) next = targetedSlots[0].position - direction * viewport * .2;
+      else if (direction > 0 && !slots.some(slot => slot.pending)) {
+        // Known cards need no scan. Start just before the last connected card
+        // so a tall initial batch cannot exhaust the scan budget before its tail.
+        const tail = lastSlot || entries.findLast(entry => entry.node?.isConnected && collection.scope.contains(entry.node))?.node;
+        if (tail) next = Math.max(next, coordinate(tail) - viewport * .6);
+      }
       next = Math.max(low, Math.min(high, next));
       const limited = Math.abs(next - beforePosition) < step * .75;
       const edge = direction > 0 ? next >= high - 2 : next <= low + 2;

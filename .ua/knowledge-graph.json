@@ -71,7 +71,7 @@
         "extension"
       ],
       "complexity": "complex",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -147,7 +147,7 @@
         "gallery"
       ],
       "complexity": "moderate",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -156,8 +156,8 @@
       "name": "albumFixture",
       "filePath": "tests/unit.cjs",
       "lineRange": [
-        1687,
-        1687
+        1736,
+        1736
       ],
       "summary": "构造带语义容器、重复卡片和图片节点的图库夹具，用于测试分组、顺序与边界条件。",
       "tags": [
@@ -166,7 +166,7 @@
         "dom-simulation"
       ],
       "complexity": "simple",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -175,8 +175,8 @@
       "name": "background",
       "filePath": "tests/unit.cjs",
       "lineRange": [
-        2498,
-        2498
+        2547,
+        2547
       ],
       "summary": "模拟 Chrome storage、runtime、contextMenus、scripting 和 tabs API，以验证后台消息路由。",
       "tags": [
@@ -186,7 +186,7 @@
         "message-routing"
       ],
       "complexity": "moderate",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -268,7 +268,7 @@
         "extension"
       ],
       "complexity": "simple",
-      "sourceHash": "778392984e7ccbcc1eaab24e2eeb91924b9c9f3707d88bc0f0c0579ab06046e8",
+      "sourceHash": "3a4fc7614850cfbabf1659309bb751cbbb54e5e34a2aca14cca93a9da019d4b1",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -979,7 +979,7 @@
         "b16"
       ],
       "complexity": "moderate",
-      "sourceHash": "b2bb1a7d26ffaf3487314a92b97fbccb14d3e1745880e387e2bd713d9a0f011b",
+      "sourceHash": "16d1b252939a89905e654a52d9f3dbe232771689acfba16662e07ac52dd0a8df",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1315,7 +1315,7 @@
         "lazy-loading"
       ],
       "complexity": "complex",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1622,7 +1622,7 @@
         "validation"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1641,7 +1641,7 @@
         "deduplication"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1659,7 +1659,26 @@
         "per-collection-cache"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
+      "sourceHashAlgorithm": "sha256-utf8-lf"
+    },
+    {
+      "id": "function:gallery.js:numberedImageSlots",
+      "type": "function",
+      "name": "numberedImageSlots",
+      "filePath": "gallery.js",
+      "lineRange": [
+        385,
+        385
+      ],
+      "summary": "从连续编号、等宽且垂直不重叠的图页容器识别尚未加载的槽位。",
+      "tags": [
+        "gallery-discovery",
+        "stable-slots",
+        "lazy-loading"
+      ],
+      "complexity": "moderate",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1668,17 +1687,17 @@
       "name": "scopeFor",
       "filePath": "gallery.js",
       "lineRange": [
-        385,
-        385
+        416,
+        416
       ],
-      "summary": "从语义结构和重复卡片中选择范围受限的同组图库。",
+      "summary": "从语义结构、连续编号图页或重复卡片选择范围受限的同组图库。",
       "tags": [
         "gallery-discovery",
         "structure",
         "scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1687,17 +1706,17 @@
       "name": "slotsFor",
       "filePath": "gallery.js",
       "lineRange": [
-        482,
-        482
+        514,
+        514
       ],
-      "summary": "从重复卡片和行结构发现同组槽位；图片候选与空槽共用唯一 ARIA 顺序。",
+      "summary": "保留同组槽位顺序，支持重复卡片、ARIA 位置与连续编号图页。",
       "tags": [
         "gallery-discovery",
         "stable-slots",
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1706,8 +1725,8 @@
       "name": "connectedEntryNode",
       "filePath": "gallery.js",
       "lineRange": [
-        541,
-        541
+        576,
+        576
       ],
       "summary": "依据身份别名和稳定槽位验证虚拟列表连接节点，避免共享占位图导致错误回连。",
       "tags": [
@@ -1716,7 +1735,7 @@
         "identity"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1725,8 +1744,8 @@
       "name": "sameEntry",
       "filePath": "gallery.js",
       "lineRange": [
-        585,
-        585
+        620,
+        620
       ],
       "summary": "优先检查明确原图身份冲突，再依据身份键、稳定槽位或身份别名匹配，保留真实 SVG。",
       "tags": [
@@ -1735,7 +1754,7 @@
         "deduplication"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1744,8 +1763,8 @@
       "name": "mergeEntries",
       "filePath": "gallery.js",
       "lineRange": [
-        707,
-        707
+        742,
+        742
       ],
       "summary": "按身份索引合并已知图片；全命中跳过插入结构，混合新项通过保序链表线性插入，重复对象引用回退到原语义。",
       "tags": [
@@ -1754,7 +1773,7 @@
         "identity-merge"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1763,8 +1782,8 @@
       "name": "collect",
       "filePath": "gallery.js",
       "lineRange": [
-        933,
-        933
+        968,
+        968
       ],
       "summary": "隔离本轮来源缓存并创建图库快照，可携带旧条目身份用于安全刷新。",
       "tags": [
@@ -1773,7 +1792,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2288,7 +2307,7 @@
         "overview"
       ],
       "complexity": "complex",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2516,7 +2535,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2535,7 +2554,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2554,7 +2573,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2572,7 +2591,7 @@
         "nested-scroll"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2591,7 +2610,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2610,7 +2629,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2619,8 +2638,8 @@
       "name": "close",
       "filePath": "viewer.js",
       "lineRange": [
-        436,
-        436
+        435,
+        435
       ],
       "summary": "关闭时中止活动扫描、清理临时状态并只恢复一次网页位置和来源提示。",
       "tags": [
@@ -2630,7 +2649,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2639,8 +2658,8 @@
       "name": "status",
       "filePath": "viewer.js",
       "lineRange": [
-        561,
-        561
+        560,
+        560
       ],
       "summary": "显示图片加载或失败状态；真实等待期间显示原创菊花动画。",
       "tags": [
@@ -2649,7 +2668,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2658,8 +2677,8 @@
       "name": "activeIndex",
       "filePath": "viewer.js",
       "lineRange": [
-        567,
-        567
+        566,
+        566
       ],
       "summary": "计算单图或双图模式的活动图片索引，并遵守锁定栏规则。",
       "tags": [
@@ -2668,7 +2687,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2677,8 +2696,8 @@
       "name": "updateCompareControls",
       "filePath": "viewer.js",
       "lineRange": [
-        578,
-        578
+        577,
+        577
       ],
       "summary": "updateCompareControls 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2687,7 +2706,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2696,8 +2715,8 @@
       "name": "updateOverviewButton",
       "filePath": "viewer.js",
       "lineRange": [
-        595,
-        595
+        594,
+        594
       ],
       "summary": "更新模式按钮、工具栏样式和当前模式适用的倍率名称。",
       "tags": [
@@ -2706,7 +2725,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2715,8 +2734,8 @@
       "name": "transformCompare",
       "filePath": "viewer.js",
       "lineRange": [
-        604,
-        604
+        603,
+        603
       ],
       "summary": "transformCompare 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2725,7 +2744,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2734,8 +2753,8 @@
       "name": "transform",
       "filePath": "viewer.js",
       "lineRange": [
-        627,
-        627
+        626,
+        626
       ],
       "summary": "transform 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2744,7 +2763,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2753,8 +2772,8 @@
       "name": "updateRuler",
       "filePath": "viewer.js",
       "lineRange": [
-        639,
-        639
+        638,
+        638
       ],
       "summary": "按当前模式更新倍率尺；全览使用独立缩略图倍率范围。",
       "tags": [
@@ -2763,7 +2782,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2772,8 +2791,8 @@
       "name": "fit",
       "filePath": "viewer.js",
       "lineRange": [
-        663,
-        663
+        662,
+        662
       ],
       "summary": "fit 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2782,7 +2801,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2791,8 +2810,8 @@
       "name": "zoom",
       "filePath": "viewer.js",
       "lineRange": [
-        679,
-        679
+        678,
+        678
       ],
       "summary": "zoom 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2801,7 +2820,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2810,8 +2829,8 @@
       "name": "setScale",
       "filePath": "viewer.js",
       "lineRange": [
-        692,
-        692
+        691,
+        691
       ],
       "summary": "setScale 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2820,7 +2839,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2829,8 +2848,8 @@
       "name": "updateLock",
       "filePath": "viewer.js",
       "lineRange": [
-        729,
-        729
+        728,
+        728
       ],
       "summary": "updateLock 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2839,7 +2858,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2848,8 +2867,8 @@
       "name": "updateFullscreenLabel",
       "filePath": "viewer.js",
       "lineRange": [
-        735,
-        735
+        734,
+        734
       ],
       "summary": "updateFullscreenLabel 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2858,7 +2877,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2867,8 +2886,8 @@
       "name": "bindPreferences",
       "filePath": "viewer.js",
       "lineRange": [
-        742,
-        742
+        741,
+        741
       ],
       "summary": "bindPreferences 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2877,7 +2896,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2886,8 +2905,8 @@
       "name": "savePreferences",
       "filePath": "viewer.js",
       "lineRange": [
-        747,
-        747
+        746,
+        746
       ],
       "summary": "保存偏好并立即更新工具栏隐藏、全览倍率与锚定布局。",
       "tags": [
@@ -2896,7 +2915,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2905,8 +2924,8 @@
       "name": "refreshLanguage",
       "filePath": "viewer.js",
       "lineRange": [
-        761,
-        761
+        760,
+        760
       ],
       "summary": "刷新本地化控件并保留当前图片或全览模式。",
       "tags": [
@@ -2915,7 +2934,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2924,8 +2943,8 @@
       "name": "cacheNeighbors",
       "filePath": "viewer.js",
       "lineRange": [
-        799,
-        799
+        798,
+        798
       ],
       "summary": "cacheNeighbors 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2934,7 +2953,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2943,8 +2962,8 @@
       "name": "renderStrip",
       "filePath": "viewer.js",
       "lineRange": [
-        815,
-        815
+        814,
+        814
       ],
       "summary": "renderStrip 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2953,7 +2972,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2962,8 +2981,8 @@
       "name": "showStrip",
       "filePath": "viewer.js",
       "lineRange": [
-        838,
-        838
+        837,
+        837
       ],
       "summary": "showStrip 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2972,7 +2991,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2981,8 +3000,8 @@
       "name": "updateEdgePreviews",
       "filePath": "viewer.js",
       "lineRange": [
-        843,
-        843
+        842,
+        842
       ],
       "summary": "updateEdgePreviews 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -2991,7 +3010,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3010,7 +3029,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3019,8 +3038,8 @@
       "name": "updateNavigationButtons",
       "filePath": "viewer.js",
       "lineRange": [
-        859,
-        859
+        858,
+        858
       ],
       "summary": "结合当前邻接边界和前后扫描状态更新导航可用性。",
       "tags": [
@@ -3029,7 +3048,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3038,8 +3057,8 @@
       "name": "renderOverview",
       "filePath": "viewer.js",
       "lineRange": [
-        1267,
-        1267
+        1266,
+        1266
       ],
       "summary": "复用全览卡片并按图片比例排版；提交 dirty 更新后刷新缓存窗口和队列优先级。",
       "tags": [
@@ -3048,7 +3067,7 @@
         "cache-invalidation"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3057,8 +3076,8 @@
       "name": "layoutOverview",
       "filePath": "viewer.js",
       "lineRange": [
-        1315,
-        1315
+        1314,
+        1314
       ],
       "summary": "按绝对序号和固定比例布置行优先或列优先槽位；应用方向、对齐、间距和缩放，同时恢复中央图片锚点。",
       "tags": [
@@ -3067,7 +3086,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3076,8 +3095,8 @@
       "name": "updateOverviewThumbnails",
       "filePath": "viewer.js",
       "lineRange": [
-        1512,
-        1512
+        1511,
+        1511
       ],
       "summary": "更新缓存窗口、清理失效作业并按可见范围排序后同步启动队列。",
       "tags": [
@@ -3086,7 +3105,7 @@
         "bounded-queue"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3095,8 +3114,8 @@
       "name": "scanDelay",
       "filePath": "viewer.js",
       "lineRange": [
-        1603,
-        1603
+        1602,
+        1602
       ],
       "summary": "scanDelay 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3105,7 +3124,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3114,8 +3133,8 @@
       "name": "done",
       "filePath": "viewer.js",
       "lineRange": [
-        1607,
-        1607
+        1606,
+        1606
       ],
       "summary": "done 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3124,7 +3143,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3133,10 +3152,10 @@
       "name": "scanSegment",
       "filePath": "viewer.js",
       "lineRange": [
-        1611,
-        1611
+        1610,
+        1610
       ],
-      "summary": "分段触发同组图库懒加载；中止时回滚本段游标、清理加载态且不计未完成槽位尝试，保留已合并的网页发现。",
+      "summary": "分段触发懒加载；已知图卡无需逐屏扫描时从同组末端附近向前探测，仍优先处理待填槽位。中止时恢复游标与网页坐标。",
       "tags": [
         "lazy-loading",
         "nested-scroll",
@@ -3144,7 +3163,7 @@
         "refresh-throttle"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3153,8 +3172,8 @@
       "name": "scanMore",
       "filePath": "viewer.js",
       "lineRange": [
-        1738,
-        1738
+        1744,
+        1744
       ],
       "summary": "按前后方向驱动限时分段扫描；完成或中止后按阅览状态决定是否安排缓存复查。",
       "tags": [
@@ -3164,7 +3183,7 @@
         "viewer-runtime"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3173,8 +3192,8 @@
       "name": "enterOverview",
       "filePath": "viewer.js",
       "lineRange": [
-        1817,
-        1817
+        1823,
+        1823
       ],
       "summary": "打开全览并按当前图片定位；重新渲染缓存窗口以恢复当前队列优先级。",
       "tags": [
@@ -3185,7 +3204,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3194,8 +3213,8 @@
       "name": "exitOverview",
       "filePath": "viewer.js",
       "lineRange": [
-        1849,
-        1849
+        1855,
+        1855
       ],
       "summary": "离开全览时中止活动扫描、恢复临时页面位置并切回图片查看状态。",
       "tags": [
@@ -3206,7 +3225,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3225,7 +3244,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3234,8 +3253,8 @@
       "name": "showSingle",
       "filePath": "viewer.js",
       "lineRange": [
-        1893,
-        1893
+        1899,
+        1899
       ],
       "summary": "加载并显示指定图片，更新尺寸、倍率状态和加载提示。",
       "tags": [
@@ -3244,7 +3263,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3253,8 +3272,8 @@
       "name": "showPair",
       "filePath": "viewer.js",
       "lineRange": [
-        2022,
-        2022
+        2028,
+        2028
       ],
       "summary": "加载并显示双图对照，更新两栏尺寸与导航状态。",
       "tags": [
@@ -3263,7 +3282,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3272,8 +3291,8 @@
       "name": "show",
       "filePath": "viewer.js",
       "lineRange": [
-        2073,
-        2073
+        2079,
+        2079
       ],
       "summary": "show 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3282,7 +3301,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3291,8 +3310,8 @@
       "name": "navigate",
       "filePath": "viewer.js",
       "lineRange": [
-        2074,
-        2074
+        2080,
+        2080
       ],
       "summary": "navigate 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3301,7 +3320,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3310,8 +3329,8 @@
       "name": "setCompare",
       "filePath": "viewer.js",
       "lineRange": [
-        2108,
-        2108
+        2114,
+        2114
       ],
       "summary": "切换单图双图；从全览切换时按焦点或中央缩略图选择起点。",
       "tags": [
@@ -3320,7 +3339,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3329,8 +3348,8 @@
       "name": "refresh",
       "filePath": "viewer.js",
       "lineRange": [
-        2128,
-        2128
+        2134,
+        2134
       ],
       "summary": "刷新图库与来源快照，向采集流程传递当前旧条目以验证来源身份，并合并保留导航位置。",
       "tags": [
@@ -3339,7 +3358,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3348,8 +3367,8 @@
       "name": "storageChanged",
       "filePath": "viewer.js",
       "lineRange": [
-        2212,
-        2212
+        2218,
+        2218
       ],
       "summary": "应用保存的偏好并更新工具栏、全览倍率和当前布局。",
       "tags": [
@@ -3358,7 +3377,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3367,8 +3386,8 @@
       "name": "fullscreen",
       "filePath": "viewer.js",
       "lineRange": [
-        2487,
-        2487
+        2493,
+        2493
       ],
       "summary": "fullscreen 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3377,7 +3396,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3386,8 +3405,8 @@
       "name": "startHold",
       "filePath": "viewer.js",
       "lineRange": [
-        2527,
-        2527
+        2533,
+        2533
       ],
       "summary": "startHold 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3396,7 +3415,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3405,8 +3424,8 @@
       "name": "followHold",
       "filePath": "viewer.js",
       "lineRange": [
-        2571,
-        2571
+        2577,
+        2577
       ],
       "summary": "followHold 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3415,7 +3434,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3424,8 +3443,8 @@
       "name": "endHold",
       "filePath": "viewer.js",
       "lineRange": [
-        2598,
-        2598
+        2604,
+        2604
       ],
       "summary": "endHold 在 viewer.js 模块中完成对应的内部处理。",
       "tags": [
@@ -3434,7 +3453,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3462,8 +3481,8 @@
       "name": "rememberSourceAnchors",
       "filePath": "viewer.js",
       "lineRange": [
-        470,
-        470
+        469,
+        469
       ],
       "summary": "记录当前图库条目相对页面与嵌套滚动容器的位置，供关闭后即时恢复和定位。",
       "tags": [
@@ -3473,7 +3492,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3482,8 +3501,8 @@
       "name": "revealSource",
       "filePath": "viewer.js",
       "lineRange": [
-        517,
-        517
+        516,
+        516
       ],
       "summary": "关闭查看器后优先恢复记录的页面坐标，再用 instant 滚动定位来源图片并播放短暂回跳提示；虚拟节点可在限时内重新挂载，用户输入可取消。",
       "tags": [
@@ -3493,7 +3512,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3502,8 +3521,8 @@
       "name": "centralOverviewIndex",
       "filePath": "viewer.js",
       "lineRange": [
-        1125,
-        1125
+        1124,
+        1124
       ],
       "summary": "返回阅览视口中心最近的可见缩略图索引。",
       "tags": [
@@ -3512,7 +3531,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3521,8 +3540,8 @@
       "name": "captureOverviewAnchor",
       "filePath": "viewer.js",
       "lineRange": [
-        1147,
-        1147
+        1146,
+        1146
       ],
       "summary": "保存中央缩略图及其相对视口位置。",
       "tags": [
@@ -3531,7 +3550,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3540,8 +3559,8 @@
       "name": "restoreOverviewAnchor",
       "filePath": "viewer.js",
       "lineRange": [
-        1154,
-        1154
+        1153,
+        1153
       ],
       "summary": "布局或图库变化后恢复中央缩略图锚点。",
       "tags": [
@@ -3550,7 +3569,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3559,8 +3578,8 @@
       "name": "pictureState",
       "filePath": "viewer.js",
       "lineRange": [
-        1810,
-        1810
+        1816,
+        1816
       ],
       "summary": "快照当前单图或双图、锁定、缩放、分隔线与来源状态。",
       "tags": [
@@ -3569,7 +3588,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3644,7 +3663,7 @@
         "page-style"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3653,8 +3672,8 @@
       "name": "centerSourceNode",
       "filePath": "viewer.js",
       "lineRange": [
-        485,
-        485
+        484,
+        484
       ],
       "summary": "用 instant 滚动将重新连接的来源图片置于网页或嵌套滚动视口中央。",
       "tags": [
@@ -3664,7 +3683,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3673,8 +3692,8 @@
       "name": "overviewCacheCount",
       "filePath": "viewer.js",
       "lineRange": [
-        1362,
-        1362
+        1361,
+        1361
       ],
       "summary": "按视觉带和设置计算前后目标图片数量；自动前缓存初始一带，向前操作后扩为两带。",
       "tags": [
@@ -3683,7 +3702,7 @@
         "automatic-cache"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3692,8 +3711,8 @@
       "name": "activateOverviewBackward",
       "filePath": "viewer.js",
       "lineRange": [
-        1368,
-        1368
+        1367,
+        1367
       ],
       "summary": "只在当前阅读轴收到明确向前输入后，将自动前缓存扩展到两视觉带并恢复需要的前向扫描。",
       "tags": [
@@ -3703,7 +3722,7 @@
         "lazy-scanning"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3712,8 +3731,8 @@
       "name": "overviewCacheWindow",
       "filePath": "viewer.js",
       "lineRange": [
-        1375,
-        1375
+        1374,
+        1374
       ],
       "summary": "把中央可见带和前后设置换算为独立、有界的缩略图预载区间。",
       "tags": [
@@ -3722,7 +3741,7 @@
         "bounds"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3731,8 +3750,8 @@
       "name": "scheduleOverviewCacheCheck",
       "filePath": "viewer.js",
       "lineRange": [
-        1561,
-        1561
+        1560,
+        1560
       ],
       "summary": "延迟复查缓存缺口，串联扫描完成后的有界重试。",
       "tags": [
@@ -3741,7 +3760,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3750,8 +3769,8 @@
       "name": "checkOverviewCache",
       "filePath": "viewer.js",
       "lineRange": [
-        1565,
-        1565
+        1564,
+        1564
       ],
       "summary": "根据可见图片和前后缓存余量提前触发对应方向扫描，并合并活动扫描期间的复查请求。",
       "tags": [
@@ -3760,7 +3779,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3798,7 +3817,7 @@
         "layout"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3807,8 +3826,8 @@
       "name": "overviewVisibleRange",
       "filePath": "viewer.js",
       "lineRange": [
-        1349,
-        1349
+        1348,
+        1348
       ],
       "summary": "根据瀑布流空间索引计算可见范围，并在位置不变时复用结果。",
       "tags": [
@@ -3817,7 +3836,7 @@
         "cache"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3883,8 +3902,8 @@
       "name": "activeSnapshot",
       "filePath": "viewer.js",
       "lineRange": [
-        572,
-        572
+        571,
+        571
       ],
       "summary": "捕获单图或双图活动栏可见部分作为模式切换反馈源。",
       "tags": [
@@ -3892,7 +3911,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3910,7 +3929,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3928,7 +3947,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3948,7 +3967,7 @@
         "overview-interaction"
       ],
       "complexity": "complex",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3957,8 +3976,8 @@
       "name": "overviewCardBox",
       "filePath": "viewer.js",
       "lineRange": [
-        1162,
-        1162
+        1161,
+        1161
       ],
       "summary": "读取固定布局赋给卡片的矩形，不使用图片自然尺寸重排框格。",
       "tags": [
@@ -3967,7 +3986,7 @@
         "geometry"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3976,8 +3995,8 @@
       "name": "queueOverviewCommit",
       "filePath": "viewer.js",
       "lineRange": [
-        1167,
-        1167
+        1166,
+        1166
       ],
       "summary": "合并布局更新；按压期间将 overviewDirty 保持为真，释放后延迟提交并刷新缩略图队列。",
       "tags": [
@@ -3986,7 +4005,7 @@
         "input"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3995,8 +4014,8 @@
       "name": "setOverviewSize",
       "filePath": "viewer.js",
       "lineRange": [
-        654,
-        654
+        653,
+        653
       ],
       "summary": "限制并保存全览缩略图 25% 至 300% 大小，保持锚点并重算布局。",
       "tags": [
@@ -4004,7 +4023,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4013,8 +4032,8 @@
       "name": "overviewEdgeDistance",
       "filePath": "viewer.js",
       "lineRange": [
-        870,
-        870
+        869,
+        869
       ],
       "summary": "按阅读方向计算全览内容到指定端点的距离。",
       "tags": [
@@ -4022,7 +4041,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4031,8 +4050,8 @@
       "name": "updateOverviewStatus",
       "filePath": "viewer.js",
       "lineRange": [
-        994,
-        994
+        993,
+        993
       ],
       "summary": "分别显示两端的加载、失败、可重试暂停和图库边界提示。",
       "tags": [
@@ -4040,7 +4059,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4049,8 +4068,8 @@
       "name": "resetOverviewEdge",
       "filePath": "viewer.js",
       "lineRange": [
-        1029,
-        1029
+        1028,
+        1028
       ],
       "summary": "释放端点位移，并按结束状态执行回弹或平滑归位。",
       "tags": [
@@ -4058,7 +4077,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4067,8 +4086,8 @@
       "name": "pushOverviewEdge",
       "filePath": "viewer.js",
       "lineRange": [
-        1043,
-        1043
+        1042,
+        1042
       ],
       "summary": "在已知边界或端点扫描加载时按滚动量阻尼移动全览层。",
       "tags": [
@@ -4076,7 +4095,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4085,8 +4104,8 @@
       "name": "releaseOverviewPress",
       "filePath": "viewer.js",
       "lineRange": [
-        2287,
-        2287
+        2293,
+        2293
       ],
       "summary": "结束指针按压并在布局 dirty 时排队提交；拖拽释放后复查当前缓存需求。",
       "tags": [
@@ -4097,7 +4116,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4116,7 +4135,7 @@
         "controls"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4125,8 +4144,8 @@
       "name": "makeEntry",
       "filePath": "gallery.js",
       "lineRange": [
-        441,
-        441
+        473,
+        473
       ],
       "summary": "创建图片条目，保留 IMG 或 CSS 背景的明确原图身份，并分离资源别名与身份别名。",
       "tags": [
@@ -4135,7 +4154,7 @@
         "image-geometry"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4178,8 +4197,8 @@
       "name": "collectOverviewItems",
       "filePath": "viewer.js",
       "lineRange": [
-        1211,
-        1211
+        1210,
+        1210
       ],
       "summary": "按稳定槽位合并真实图片与待加载占位；保留已分配轨道，填入中间新图并删除失效占位。",
       "tags": [
@@ -4188,7 +4207,7 @@
         "placeholder"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4216,8 +4235,8 @@
       "name": "overviewEdgeIntent",
       "filePath": "viewer.js",
       "lineRange": [
-        1060,
-        1060
+        1059,
+        1059
       ],
       "summary": "在图库端点提供滚动阻力；只有同向累积意图达到阈值才解除暂停或结束状态并重试一次。",
       "tags": [
@@ -4226,7 +4245,7 @@
         "retry"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4251,8 +4270,8 @@
       "name": "overviewSourceLoads",
       "filePath": "viewer.js",
       "lineRange": [
-        875,
-        875
+        874,
+        874
       ],
       "summary": "确认当前扫描方向的缓存范围内，图库图像来源是否仍在实际网络加载。",
       "tags": [
@@ -4261,7 +4280,7 @@
         "source-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4270,8 +4289,8 @@
       "name": "overviewScanDemandSatisfied",
       "filePath": "viewer.js",
       "lineRange": [
-        887,
-        887
+        886,
+        886
       ],
       "summary": "检查当前缓存范围的缩略图任务、待解析槽位与额外图片发现缺口；任务在队列中不代表已解码。",
       "tags": [
@@ -4280,7 +4299,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4289,8 +4308,8 @@
       "name": "overviewSlotPending",
       "filePath": "viewer.js",
       "lineRange": [
-        902,
-        902
+        901,
+        901
       ],
       "summary": "按稳定槽位的有限重试次数判断空卡片是否仍需懒加载触发。",
       "tags": [
@@ -4299,7 +4318,7 @@
         "slot-attempts"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4308,8 +4327,8 @@
       "name": "scanResolvedSnapshot",
       "filePath": "viewer.js",
       "lineRange": [
-        937,
-        937
+        936,
+        936
       ],
       "summary": "从同组图库条目、来源与稳定槽位创建扫描状态快照。",
       "tags": [
@@ -4318,7 +4337,7 @@
         "identity"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4327,8 +4346,8 @@
       "name": "scanResolvedProgress",
       "filePath": "viewer.js",
       "lineRange": [
-        952,
-        952
+        951,
+        951
       ],
       "summary": "比较扫描前后的同组图库来源、条目和稳定槽位身份，判断是否取得实际进展。",
       "tags": [
@@ -4337,7 +4356,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4346,8 +4365,8 @@
       "name": "scanViewportSourceLoad",
       "filePath": "viewer.js",
       "lineRange": [
-        958,
-        958
+        957,
+        957
       ],
       "summary": "只定位同组图库扫描视口附近尚未完成的有效图片来源，用于区分网络加载与无进展。",
       "tags": [
@@ -4356,7 +4375,7 @@
         "scoped-image"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4365,8 +4384,8 @@
       "name": "scanSlotSignature",
       "filePath": "viewer.js",
       "lineRange": [
-        1079,
-        1079
+        1078,
+        1078
       ],
       "summary": "为同组图库稳定槽位计算来源、顺序及待加载状态签名。",
       "tags": [
@@ -4375,7 +4394,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4384,8 +4403,8 @@
       "name": "scanOneSlotSignature",
       "filePath": "viewer.js",
       "lineRange": [
-        1086,
-        1086
+        1085,
+        1085
       ],
       "summary": "计算一个待加载槽位的来源与状态签名，为有限重试计数提供依据。",
       "tags": [
@@ -4394,7 +4413,7 @@
         "identity"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4403,8 +4422,8 @@
       "name": "explicitScanBoundary",
       "filePath": "viewer.js",
       "lineRange": [
-        1090,
-        1090
+        1089,
+        1089
       ],
       "summary": "仅当完整可靠的 ARIA 槽位顺序、总数和图片解析状态一致时确认图库端点。",
       "tags": [
@@ -4413,7 +4432,7 @@
         "aria"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4422,8 +4441,8 @@
       "name": "scanSourceFailureCount",
       "filePath": "viewer.js",
       "lineRange": [
-        1107,
-        1107
+        1106,
+        1106
       ],
       "summary": "只统计扫描方向上的同组图库失败图像来源，不把无关页面图片算作扫描失败。",
       "tags": [
@@ -4432,7 +4451,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4441,8 +4460,8 @@
       "name": "queueGalleryRefresh",
       "filePath": "viewer.js",
       "lineRange": [
-        2248,
-        2248
+        2254,
+        2254
       ],
       "summary": "以尾随延迟和最大等待合并 DOM 与图片事件；扫描期间将图库刷新延后至扫描结束。",
       "tags": [
@@ -4451,7 +4470,7 @@
         "scan-scheduling"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4476,8 +4495,8 @@
       "name": "ordered",
       "filePath": "gallery.js",
       "lineRange": [
-        838,
-        838
+        873,
+        873
       ],
       "summary": "当所有候选均有唯一有效 ARIA 序号时，按该序号排列图片节点和图库槽位。",
       "tags": [
@@ -4486,7 +4505,7 @@
         "stable-slots"
       ],
       "complexity": "simple",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4495,8 +4514,8 @@
       "name": "overviewImageRange",
       "filePath": "viewer.js",
       "lineRange": [
-        1387,
-        1387
+        1386,
+        1386
       ],
       "summary": "按真实图片来源统计前后缩略图缓存；空白预留槽不消耗目标图片数量。",
       "tags": [
@@ -4505,7 +4524,7 @@
         "pending-slots"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4514,8 +4533,8 @@
       "name": "overviewNeedsDiscovery",
       "filePath": "viewer.js",
       "lineRange": [
-        1391,
-        1391
+        1390,
+        1390
       ],
       "summary": "在图片缓存余量前检查一个视觉带，决定何时继续发现同组图库图片。",
       "tags": [
@@ -4524,7 +4543,7 @@
         "preload"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4533,8 +4552,8 @@
       "name": "scanSlotPending",
       "filePath": "viewer.js",
       "lineRange": [
-        905,
-        905
+        904,
+        904
       ],
       "summary": "判断空图库槽位是否属于当前全览需求，忽略视口投影之外的无关旧槽。",
       "tags": [
@@ -4542,7 +4561,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4551,8 +4570,8 @@
       "name": "overviewPendingForSide",
       "filePath": "viewer.js",
       "lineRange": [
-        924,
-        924
+        923,
+        923
       ],
       "summary": "按阅读方向把可见空槽需求分配给前向或后向扫描。",
       "tags": [
@@ -4560,7 +4579,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4569,8 +4588,8 @@
       "name": "clearOverviewPress",
       "filePath": "viewer.js",
       "lineRange": [
-        2275,
-        2275
+        2281,
+        2281
       ],
       "summary": "立即结束全览按压状态，释放可信指针捕获并恢复仍在查看器中的动画。",
       "tags": [
@@ -4578,7 +4597,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4587,8 +4606,8 @@
       "name": "scrollSourceTo",
       "filePath": "viewer.js",
       "lineRange": [
-        928,
-        928
+        927,
+        927
       ],
       "summary": "沿源图库滚动轴使用 instant 行为移动一个扫描区段，并返回实际滚动位置。",
       "tags": [
@@ -4596,7 +4615,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4605,8 +4624,8 @@
       "name": "moveHeldImage",
       "filePath": "viewer.js",
       "lineRange": [
-        2576,
-        2576
+        2582,
+        2582
       ],
       "summary": "按指针位移更新普通图或双图查看器的拖拽位置，不依赖系统滚动平滑样式。",
       "tags": [
@@ -4614,7 +4633,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4623,8 +4642,8 @@
       "name": "visibleSourceBox",
       "filePath": "viewer.js",
       "lineRange": [
-        488,
-        488
+        487,
+        487
       ],
       "summary": "将来源图片可见区域裁切到页面视口与嵌套滚动容器边界，作为返回提示的落点。",
       "tags": [
@@ -4632,7 +4651,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4641,8 +4660,8 @@
       "name": "finishSourceReturn",
       "filePath": "viewer.js",
       "lineRange": [
-        505,
-        505
+        504,
+        504
       ],
       "summary": "居中来源节点并在网页 top layer 播放缩图及目标描边。",
       "tags": [
@@ -4650,7 +4669,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4659,8 +4678,8 @@
       "name": "centralOverviewItem",
       "filePath": "viewer.js",
       "lineRange": [
-        1130,
-        1130
+        1129,
+        1129
       ],
       "summary": "找出阅览视口中离画面中心最近的图片卡片。",
       "tags": [
@@ -4668,7 +4687,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4677,8 +4696,8 @@
       "name": "overviewSnapshot",
       "filePath": "viewer.js",
       "lineRange": [
-        513,
-        513
+        512,
+        512
       ],
       "summary": "截取全览视口中的中央缩略图，以便关闭时将其动画回网页来源。",
       "tags": [
@@ -4686,7 +4705,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4705,7 +4724,7 @@
         "bounded-sampling"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4807,7 +4826,7 @@
         "performance"
       ],
       "complexity": "simple",
-      "sourceHash": "808a0ef6428dc310c016244938d8b7169c54c18f545f92369f544fd4ae0cac9f",
+      "sourceHash": "101eb1e56b03a3492971197f7d898d306b600fb7ff29977af8ebf0c527832b42",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4824,7 +4843,7 @@
         "performance"
       ],
       "complexity": "moderate",
-      "sourceHash": "972424e559fb8b9ed35d5822b4896876e963d8784bef7244b8f68a45a5291bf5",
+      "sourceHash": "5ef503fb4768892601efe29023e4d1716f82d441bf26a0586bdb66d3a1d681e3",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4841,7 +4860,7 @@
         "refresh-throttle"
       ],
       "complexity": "moderate",
-      "sourceHash": "c65e921df1ed039be684c87fa34bafa99fde4706ca8ecb7019a67ce6ea40bcd7",
+      "sourceHash": "9e5696472427e471874fec8f67e25cb06ff2be3cdff0992c29e0d591bd5875f4",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4850,8 +4869,8 @@
       "name": "entryMatcher",
       "filePath": "gallery.js",
       "lineRange": [
-        594,
-        594
+        629,
+        629
       ],
       "summary": "以身份键、槽位与身份别名建立索引，避免共享占位符引起误匹配。",
       "tags": [
@@ -4860,7 +4879,7 @@
         "deduplication"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4878,7 +4897,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4890,13 +4909,13 @@
         309,
         309
       ],
-      "summary": "优先选取已溢出的近端滚动容器，无容器溢出时保留可增长的 auto 容器。",
+      "summary": "优先使用确实可滚动的图库祖先，其次使用可滚动文档，最后保留可能增长的内部容器。",
       "tags": [
         "nested-scroll",
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4905,8 +4924,8 @@
       "name": "refreshScanScroller",
       "filePath": "viewer.js",
       "lineRange": [
-        327,
-        327
+        326,
+        326
       ],
       "summary": "在图库尺寸变化后更新扫描容器和方向游标，避免继续驱动已不适用的滚动轴。",
       "tags": [
@@ -4914,7 +4933,7 @@
         "scan-state"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4923,8 +4942,8 @@
       "name": "cancelGalleryRefresh",
       "filePath": "viewer.js",
       "lineRange": [
-        2231,
-        2231
+        2237,
+        2237
       ],
       "summary": "关闭查看器时取消延迟图库刷新并清空排队状态。",
       "tags": [
@@ -4932,7 +4951,7 @@
         "cleanup"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4941,8 +4960,8 @@
       "name": "flushGalleryRefresh",
       "filePath": "viewer.js",
       "lineRange": [
-        2234,
-        2234
+        2240,
+        2240
       ],
       "summary": "合并刷新当前图库，比较来源签名并在内容确有变化时恢复扫描状态。",
       "tags": [
@@ -4950,7 +4969,7 @@
         "scan-resume"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4959,8 +4978,8 @@
       "name": "collectSnapshot",
       "filePath": "gallery.js",
       "lineRange": [
-        865,
-        865
+        900,
+        900
       ],
       "summary": "建立同组图库快照；刷新已有图片时校验 canonical 或当前绘制来源，并优先在旧稳定槽位恢复候选。",
       "tags": [
@@ -4969,7 +4988,7 @@
         "slot-matching"
       ],
       "complexity": "complex",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4978,8 +4997,8 @@
       "name": "slotMatcher",
       "filePath": "gallery.js",
       "lineRange": [
-        846,
-        846
+        881,
+        881
       ],
       "summary": "按 DOM 祖先建立槽位索引，保留原槽位数组中最早匹配项，避免逐候选扫描整组槽位。",
       "tags": [
@@ -4988,7 +5007,7 @@
         "performance"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5007,7 +5026,7 @@
         "performance"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5016,8 +5035,8 @@
       "name": "queueOverviewThumbnail",
       "filePath": "viewer.js",
       "lineRange": [
-        1478,
-        1478
+        1477,
+        1477
       ],
       "summary": "为可见或缓存范围内的图库项创建、复用并排队缩略图加载任务。",
       "tags": [
@@ -5026,7 +5045,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5035,8 +5054,8 @@
       "name": "pumpOverviewThumbnails",
       "filePath": "viewer.js",
       "lineRange": [
-        1464,
-        1464
+        1463,
+        1463
       ],
       "summary": "按队列当前优先级启动有效作业，并将并发限制在六张以内。",
       "tags": [
@@ -5045,7 +5064,7 @@
         "bounded-concurrency"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5054,8 +5073,8 @@
       "name": "startOverviewThumbnail",
       "filePath": "viewer.js",
       "lineRange": [
-        1443,
-        1443
+        1442,
+        1442
       ],
       "summary": "加载并解码缩略图，处理超时、失败和当前任务身份校验。",
       "tags": [
@@ -5064,7 +5083,7 @@
         "decode"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5073,8 +5092,8 @@
       "name": "markOverviewThumbnailReady",
       "filePath": "viewer.js",
       "lineRange": [
-        1407,
-        1407
+        1406,
+        1406
       ],
       "summary": "确认当前缩略图已解码，更新卡片状态并在布局干净时调度有界队列补位。",
       "tags": [
@@ -5083,7 +5102,7 @@
         "decode"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5092,8 +5111,8 @@
       "name": "failOverviewThumbnail",
       "filePath": "viewer.js",
       "lineRange": [
-        1429,
-        1429
+        1428,
+        1428
       ],
       "summary": "标记失败并释放并发槽，保留退避策略；布局干净且仍在阅览时调度后续作业。",
       "tags": [
@@ -5102,7 +5121,7 @@
         "retry"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5111,8 +5130,8 @@
       "name": "dropOverviewThumbnail",
       "filePath": "viewer.js",
       "lineRange": [
-        1398,
-        1398
+        1397,
+        1397
       ],
       "summary": "取消缩略图任务，释放活动槽位并按需移除图像来源。",
       "tags": [
@@ -5121,7 +5140,7 @@
         "cancellation"
       ],
       "complexity": "simple",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5169,7 +5188,7 @@
         "image-identity",
         "proxy-source"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         24,
@@ -5187,7 +5206,7 @@
         "dom-order",
         "shadow-dom"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         247,
@@ -5205,7 +5224,7 @@
         "mixed-media",
         "dom-order"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         255,
@@ -5222,7 +5241,7 @@
         "image-source",
         "css-background"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         109,
@@ -5239,7 +5258,7 @@
         "gallery-structure",
         "media"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         301,
@@ -5256,7 +5275,7 @@
         "gallery-structure",
         "repeated-cards"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         308,
@@ -5274,7 +5293,7 @@
         "deduplication",
         "scope"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         321,
@@ -5291,7 +5310,7 @@
         "image-source",
         "detail-link"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         374,
@@ -5309,7 +5328,7 @@
         "deduplication",
         "scope"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         332,
@@ -5326,7 +5345,7 @@
         "visibility",
         "gallery-discovery"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
         296,
@@ -5344,11 +5363,11 @@
         "eligibility",
         "placeholders"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
-        414,
-        414
+        446,
+        446
       ]
     },
     {
@@ -5362,11 +5381,11 @@
         "thumbnail",
         "lazy-loading"
       ],
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf",
       "lineRange": [
-        424,
-        424
+        456,
+        456
       ]
     },
     {
@@ -5375,8 +5394,8 @@
       "name": "matchAliases",
       "filePath": "gallery.js",
       "lineRange": [
-        571,
-        571
+        606,
+        606
       ],
       "summary": "优先返回图片身份别名，并为未带新字段的已有条目保留兼容回退。",
       "tags": [
@@ -5385,7 +5404,7 @@
         "deduplication"
       ],
       "complexity": "simple",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5403,7 +5422,7 @@
         "gallery-discovery"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5421,7 +5440,7 @@
         "gallery-discovery"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5430,8 +5449,8 @@
       "name": "matchingNodes",
       "filePath": "gallery.js",
       "lineRange": [
-        554,
-        554
+        589,
+        589
       ],
       "summary": "为候选媒体建立临时来源缓存并复用条目匹配索引，检查虚拟图库的回连候选。",
       "tags": [
@@ -5439,7 +5458,7 @@
         "gallery-discovery"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5499,7 +5518,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5508,8 +5527,8 @@
       "name": "scanSlotHasSelectedSource",
       "filePath": "viewer.js",
       "lineRange": [
-        914,
-        914
+        913,
+        913
       ],
       "summary": "处理 scanSlotHasSelectedSource 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5517,7 +5536,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5526,8 +5545,8 @@
       "name": "entryIdentity",
       "filePath": "viewer.js",
       "lineRange": [
-        1925,
-        1925
+        1931,
+        1931
       ],
       "summary": "处理 entryIdentity 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5535,7 +5554,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5544,8 +5563,8 @@
       "name": "entrySourceRevision",
       "filePath": "viewer.js",
       "lineRange": [
-        1934,
-        1934
+        1940,
+        1940
       ],
       "summary": "处理 entrySourceRevision 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5553,7 +5572,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5562,8 +5581,8 @@
       "name": "findEntryIndex",
       "filePath": "viewer.js",
       "lineRange": [
-        1937,
-        1937
+        1943,
+        1943
       ],
       "summary": "处理 findEntryIndex 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5571,7 +5590,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5580,8 +5599,8 @@
       "name": "createPreviousEntrySnapshotIndex",
       "filePath": "viewer.js",
       "lineRange": [
-        1947,
-        1947
+        1953,
+        1953
       ],
       "summary": "处理 createPreviousEntrySnapshotIndex 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5589,7 +5608,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5598,8 +5617,8 @@
       "name": "previousEntrySnapshot",
       "filePath": "viewer.js",
       "lineRange": [
-        1964,
-        1964
+        1970,
+        1970
       ],
       "summary": "处理 previousEntrySnapshot 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5607,7 +5626,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5616,8 +5635,8 @@
       "name": "refreshSingleSource",
       "filePath": "viewer.js",
       "lineRange": [
-        1978,
-        1978
+        1984,
+        1984
       ],
       "summary": "处理 refreshSingleSource 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5625,7 +5644,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5634,8 +5653,8 @@
       "name": "refreshCompareSource",
       "filePath": "viewer.js",
       "lineRange": [
-        2002,
-        2002
+        2008,
+        2008
       ],
       "summary": "处理 refreshCompareSource 相关的来源身份、缓存或扫描刷新。",
       "tags": [
@@ -5643,7 +5662,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5652,8 +5671,8 @@
       "name": "preferredRefreshMatches",
       "filePath": "gallery.js",
       "lineRange": [
-        801,
-        801
+        836,
+        836
       ],
       "summary": "刷新时仅接受相同且无歧义的 canonical identity，或无 canonical 时唯一且精确相同的当前来源；背景只认可单个实际绘制的 CSS URL。",
       "tags": [
@@ -5662,7 +5681,7 @@
         "virtual-list"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5671,8 +5690,8 @@
       "name": "refreshFallbackMedia",
       "filePath": "gallery.js",
       "lineRange": [
-        832,
-        832
+        867,
+        867
       ],
       "summary": "首选节点失效时，只在仍连接的旧稳定卡片槽位内寻找替代媒体候选，不扫描整组图库。",
       "tags": [
@@ -5681,7 +5700,7 @@
         "bounded-search"
       ],
       "complexity": "simple",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5738,7 +5757,7 @@
         "gallery-order"
       ],
       "complexity": "moderate",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5757,7 +5776,7 @@
         "all-hit-fast-path"
       ],
       "complexity": "simple",
-      "sourceHash": "cc83439a6f15cfd798c26134c8be51a244f598efbb62760fa19c8592ef72e1f0",
+      "sourceHash": "2e4c9b8a0656bbbbde0ffe2a5910dba4f4f3675d44a847c5354bca46af68e8ca",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5795,7 +5814,7 @@
         "canonical-source"
       ],
       "complexity": "moderate",
-      "sourceHash": "9ddb7b9d5b57c2e222e012dab91888865c9d3554488ac0bd1e54ae8e73bacaa8",
+      "sourceHash": "07c326d92090691fde7895e55c437b4a00b28ccc2f295e72df268e3a20fe856c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5804,8 +5823,8 @@
       "name": "scheduleOverviewThumbnailPump",
       "filePath": "viewer.js",
       "lineRange": [
-        1471,
-        1471
+        1470,
+        1470
       ],
       "summary": "合并释放槽位事件为零延迟任务；仅在阅览打开且布局非 dirty 时调度，并在回调中再次复核状态。",
       "tags": [
@@ -5816,7 +5835,7 @@
         "dirty-layout-gate"
       ],
       "complexity": "moderate",
-      "sourceHash": "e14eef34d541c239ff20b48174d4967bc3448c24ab12410bfe04245c8c7c3147",
+      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5833,7 +5852,7 @@
         "virtual-scroller"
       ],
       "complexity": "moderate",
-      "sourceHash": "1d6f8146e36e8e6b76c9df1c43724205f48be916df7ba0720572c35cb91f0f31",
+      "sourceHash": "a42871c63f208efa5f356df5f35621635c77b6483eaa8db51277d9aa993166e3",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     }
   ],
@@ -10705,6 +10724,22 @@
     },
     {
       "source": "function:gallery.js:scopeFor",
+      "target": "function:gallery.js:numberedImageSlots",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "识别懒加载的连续编号图页组。"
+    },
+    {
+      "source": "function:gallery.js:slotsFor",
+      "target": "function:gallery.js:numberedImageSlots",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "将连续编号图页和空白占位纳入同一槽位序列。"
+    },
+    {
+      "source": "function:gallery.js:scopeFor",
       "target": "function:gallery.js:nestedGalleryRows",
       "type": "calls",
       "direction": "forward",
@@ -12269,7 +12304,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.8,
-      "description": "覆盖中止回滚扫描游标、清除加载态、保留来源发现且不消耗未完成槽位重试。"
+      "description": "验证中止复原，以及跨越已发现的长图库、在可滚动文档上触发下一批。"
     },
     {
       "source": "function:viewer.js:scanMore",
@@ -12520,6 +12555,7 @@
         "file:gallery.js",
         "function:gallery.js:collect",
         "function:gallery.js:scopeFor",
+        "function:gallery.js:numberedImageSlots",
         "function:gallery.js:sources",
         "function:gallery.js:key",
         "function:gallery.js:slotsFor",

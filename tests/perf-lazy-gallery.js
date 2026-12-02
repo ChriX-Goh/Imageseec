@@ -22,6 +22,7 @@
     events: []
   };
   if (config.nested) region.classList.add('nested');
+  else if (params.get('expandingWrapper') === '1') region.classList.add('expanding');
 
   const emit = (type, detail = {}) => {
     const entry = { type, time: performance.now(), ...detail };

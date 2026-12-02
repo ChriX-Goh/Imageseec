@@ -1464,6 +1464,55 @@ test('repeated reserved image slots exclude unrelated recommendation cards', () 
   assert.ok(slots.every(s => s.stable)); assert.equal(new Set(slots.map(s => s.key)).size, 18);
 });
 
+test('numbered reader measures all reserved panels and fills late pages in order', () => {
+  const { c, image } = context(), gallery = c.ImageLens.gallery;
+  const body = { tagName: 'BODY', children: [] };
+  c.document.body = body;
+  const makeNode = (tagName, id, parentElement, width, height, top = 0) => {
+    const node = { tagName, id, parentElement, children: [], isConnected: true, className: '',
+      getAttribute: name => name === 'id' ? id : null, closest: () => null,
+      getBoundingClientRect: () => ({ left: 0, top, right: width, bottom: top + height, width, height }),
+      querySelectorAll(selector) {
+        const descendants = this.children.flatMap(child => [child, ...(child.querySelectorAll?.('*') || [])]);
+        return selector === 'img' ? descendants.filter(child => child.tagName === 'IMG') : descendants;
+      },
+      contains(child) { for (; child; child = child.parentElement) if (child === this) return true; return false; } };
+    parentElement.children.push(node);
+    return node;
+  };
+  const reader = makeNode('DIV', 'reader', body, 490, 350000);
+  const panels = Array.from({ length: 128 }, (_, index) => {
+    makeNode('A', `place-${index}`, reader, 0, 0);
+    const panel = makeNode('DIV', `page-${index + 1}`, reader, 490, 2700, index * 2700);
+    const icon = image(`https://media.example.test/control-${index}.png`);
+    Object.assign(icon, { parentElement: panel, querySelectorAll: () => [], getBoundingClientRect: () => ({ width: 20, height: 20 }) });
+    panel.children.push(icon);
+    return panel;
+  });
+  makeNode('DIV', 'related-1', reader, 490, 700, 350000);
+  const addPhoto = index => {
+    const panel = panels[index], photo = image(`https://media.example.test/photo-${index}.jpg`);
+    Object.assign(photo, { parentElement: panel, querySelectorAll: () => [], getBoundingClientRect: () => ({ width: 480, height: 650 }) });
+    panel.children.push(photo);
+    return photo;
+  };
+  const first = addPhoto(0);
+  const initial = gallery.collect(first.src, first);
+  assert.equal(initial.scope, reader);
+  assert.equal(initial.entries.length, 1);
+  assert.equal(initial.slots.length, 128);
+  assert.equal(initial.slots.filter(slot => slot.pending).length, 127);
+  assert.ok(initial.slots.every(slot => slot.stable));
+  addPhoto(97);
+  addPhoto(1);
+  const refreshed = gallery.collect(first.src, first, reader, initial.entries[0]);
+  assert.deepEqual(plain(refreshed.entries.map(entry => entry.slotKey)), ['id:page-1', 'id:page-2', 'id:page-98']);
+  assert.equal(refreshed.slots[97].pending, false);
+  panels[97].getBoundingClientRect = () => panels[96].getBoundingClientRect();
+  assert.equal(gallery.slotsFor(reader, first, false).filter(slot => slot.stable).length, 0,
+    'overlapping cards must not establish a numbered stack');
+});
+
 test('connected virtual nodes are revalidated before exit navigation', () => {
   const { c, image } = context(), g = c.ImageLens.gallery;
   const node = image('https://media.example.test/first.jpg'); node.isConnected = true;

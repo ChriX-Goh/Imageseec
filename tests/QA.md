@@ -1,5 +1,9 @@
 # Verification record
 
+## Source candidate: 2.0 b26
+
+The document is selected when gallery wrappers declare overflow but have no scroll range. Forward scanning can start near the last known card when there are no unresolved slots. In the in-app browser, identical source fixtures with 160 images and a full-height overflow wrapper stayed at 160 on the prior viewer and reached 180 on the current viewer. The source page appended two batches and returned to its original scroll offset between scans. Installed-version verification is tracked independently.
+
 ## Source candidate: 2.0 b17
 
 Gallery discovery now discards empty image identities in repeated-card detection and chooses representatives with usable sources, avoiding a false image group around an enlarged transparent placeholder. A slot with descendant media checks that media before considering its own background. Mixed IMG and CSS-background candidates follow light-DOM order. Automated tests cover these structures and preserve unresolved slots. An in-app browser source fixture with ten generic cards, enlarged transparent placeholders and hidden image variants opened item 5 of 10 and navigated to items 6 and 4. This is not an installed-extension or live-site acceptance result. Separate image groups can still be mixed on some pages; fast-scroll and multi-site final acceptance remain open. No package or store submission.

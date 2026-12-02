@@ -382,6 +382,37 @@
       return '';
     } catch { return ''; }
   }
+  function numberedImageSlots(scope, seed) {
+    if (seed?.tagName !== 'IMG' || !isVisibleCandidate(seed) ||
+        seed.closest?.('header, nav, footer, [role="navigation"]')) return [];
+    let card = seed;
+    while (card.parentElement && card.parentElement !== scope) card = card.parentElement;
+    if (card.parentElement !== scope) return [];
+    const idParts = value => /^(.*?\D)(\d+)$/.exec(value || '');
+    const selectedId = idParts(card.id);
+    if (!selectedId) return [];
+    const cardBox = card.getBoundingClientRect();
+    const seedBox = seed.getBoundingClientRect();
+    if (cardBox.width < 72 || seedBox.width < cardBox.width * .65) return [];
+    const cards = [];
+    let previousNumber, previousBottom = -Infinity;
+    for (const node of scope.children || []) {
+      if (node.tagName !== card.tagName) continue;
+      const parts = idParts(node.id);
+      if (parts?.[1] !== selectedId[1]) continue;
+      const number = Number(parts[2]);
+      const box = node.getBoundingClientRect();
+      if (!Number.isSafeInteger(number) || box.height < 72 || Math.abs(box.width - cardBox.width) > cardBox.width * .15 ||
+          Math.abs(box.left - cardBox.left) > cardBox.width * .15 || box.top < previousBottom - 2 ||
+          (previousNumber !== undefined && number !== previousNumber + 1)) return [];
+      cards.push(node);
+      previousNumber = number;
+      previousBottom = box.bottom;
+    }
+    // Contiguous, non-overlapping page-sized panels provide slot evidence
+    // even before the reader creates any descendants in most of them.
+    return cards.length >= 3 ? cards : [];
+  }
   function scopeFor(seed) {
     if (!seed) return null;
     const semantic = seed.closest('[data-gallery], [role="list"], [role="grid"], [role="feed"], [aria-roledescription*="gallery" i], .gallery, .masonry, .photos, .photo-list, .image-grid');
@@ -390,6 +421,7 @@
     // Find a bounded parent whose direct children resolve to distinct image cards.
     let structuralScope = null;
     for (let parent = seed.parentElement; parent && parent !== document.body && parent !== document.documentElement; parent = parent.parentElement) {
+      if (numberedImageSlots(parent, seed).length) return parent;
       if (nestedGalleryRows(parent)) return parent;
       if (!structuralScope && (repeatedMediaCards(parent) || linkedImageCards(parent))) structuralScope = parent;
     }
@@ -497,7 +529,8 @@
     const rows = nested ? [...scope.children].filter(node => node.tagName === container.tagName &&
       rowClasses.every(name => String(node.className || '').split(/\s+/).includes(name))) : [scope];
     const children = rows.flatMap(row => [...(row.children || [])]);
-    const cards = children.filter(node => {
+    const numbered = nested ? [] : numberedImageSlots(scope, seed);
+    const cards = numbered.length ? numbered : children.filter(node => {
       if (node.tagName !== card.tagName) return false;
       const rect = node.getBoundingClientRect?.();
       if (!rect) return false;
@@ -525,14 +558,16 @@
     });
     if (cards.length < 2) return [];
     // Infer a repeated, unique identity attribute without naming a site or framework.
-    const identity = [...(card.attributes || [])].map(a => a.name).find(name => {
+    const identity = numbered.length ? 'id' : [...(card.attributes || [])].map(a => a.name).find(name => {
       if (!/^data-.*(?:id|key|uuid)$|^aria-posinset$|^aria-rowindex$/.test(name)) return false;
       const values = cards.map(node => node.getAttribute(name));
       return values.every(value => value && value.length <= 256) && new Set(values).size === cards.length;
     });
     return ordered(cards).map((node, order) => {
       if (!slotIds.has(node)) slotIds.set(node, `slot-${++nextSlotId}`);
-      const descendants = mediaNodes(node), media = descendants.length ? descendants : [node];
+      const descendants = mediaNodes(node), media = numbered.length
+        ? descendants.filter(item => eligible(item, seed, true))
+        : descendants.length ? descendants : [node];
       return { node, order, key: identity ? `${identity}:${node.getAttribute(identity)}` : slotIds.get(node), stable: Boolean(identity),
         pending: !media.some(item => sources(item).some(source => !/^data:image\/(gif|svg\+xml)/i.test(source) ||
           item.complete && item.naturalWidth > 2 && item.naturalHeight > 2)) };

@@ -30,7 +30,7 @@ function viewerFunction(name) {
 }
 
 function makeHarness(options = {}) {
-  const { abortOnTimer = true, abortDelayNumber = 1, sourceProgress = false, virtualizeOnRefresh = false, seedEntries = false, sourceLoadingOnPoll = false } = options;
+  const { abortOnTimer = true, abortDelayNumber = 1, sourceProgress = false, virtualizeOnRefresh = false, seedEntries = false, sourceLoadingOnPoll = false, expandingWrapper = false } = options;
   const initialCursor = Object.hasOwn(options, 'initialCursor') ? options.initialCursor : 500;
   const body = { tagName: 'BODY', isConnected: true, parentElement: null };
   const documentElement = { tagName: 'HTML', isConnected: true, parentElement: null };
@@ -75,12 +75,22 @@ function makeHarness(options = {}) {
   let restoreCount = 0, removedObservers = 0, abortAtDelay = abortOnTimer, delayCount = 0, clock = 0;
   let rootPageY = 73;
   const windowState = { get scrollY() { return rootPageY; }, scrollTo({ top }) { rootPageY = top; } };
+  const documentHeight = expandingWrapper ? 4800 : 1900;
+  const finalCardY = 4650;
+  const tailSlot = { key: 'tail-slot', pending: false, node: { ...slotNode,
+    getBoundingClientRect: () => ({ left: 0, top: finalCardY - rootPageY, width: 300, height: 150 }) } };
+  if (expandingWrapper) {
+    scroller.style.overflowY = 'scroll';
+    scroller.clientHeight = scroller.scrollHeight = documentHeight;
+    slot.pending = false;
+    slotNode.getBoundingClientRect = () => ({ left: 0, top: 80 - rootPageY, width: 300, height: 150 });
+  }
   class FakeObserver { observe() {} disconnect() { removedObservers++; } }
   context = vm.createContext({
     AbortController, MutationObserver: FakeObserver, URL, Set, Map, Math, Number, Object, Boolean, String,
     performance: { now: () => clock }, innerHeight: 100, innerWidth: 320, window: windowState,
     cancelAnimationFrame: () => {}, setTestClock: value => { clock = value; },
-    document: { baseURI: 'https://fixture.invalid/', body, documentElement, scrollingElement: { scrollHeight: 1900 } },
+    document: { baseURI: 'https://fixture.invalid/', body, documentElement, scrollingElement: { scrollHeight: documentHeight } },
     getComputedStyle: node => node.style || { overflowX: 'visible', overflowY: 'visible' },
     lens: { gallery: { sources: () => [] } },
     setTimeout(callback, delay) {
@@ -102,6 +112,8 @@ function makeHarness(options = {}) {
     clearTimeout,
     enableAbortOnDelay: () => { abortAtDelay = true; delayCount = 0; },
     scroller, nextScroller, scope, nextScope, slot, nextSlot, sourceProgress, virtualizeOnRefresh, initialCursor, seedEntries, sourceLoadingOnPoll,
+    expandingWrapper, tailSlot,
+    atFeedTrigger: () => rootPageY + 100 >= finalCardY + 50,
     getRestoreCount: () => restoreCount,
     getRootPageY: () => rootPageY,
     incrementRestore: () => { restoreCount++; }, getObserverDisconnects: () => removedObservers
@@ -118,7 +130,7 @@ function makeHarness(options = {}) {
       'function productionScheduleOverviewCacheCheck(delay = 650) { if (!watchAutomaticRescan) { overviewCacheCheckCount++; return; }')
     .replace('overviewCacheCheckTimer = 0; checkOverviewCache();',
       'overviewCacheCheckTimer = 0; overviewCacheCheckCount++; checkOverviewCache();');
-  const code = [viewerFunction('scanDelay'), viewerFunction('refreshScrollCandidates'), viewerFunction('scanTargetFor'),
+  const code = [viewerFunction('scanDelay'), viewerFunction('scrollSourceTo'), viewerFunction('refreshScrollCandidates'), viewerFunction('scanTargetFor'),
     viewerFunction('refreshScanScroller'), scanSegmentSource, viewerFunction('scanMore'), scheduleSource,
     'function scheduleOverviewCacheCheck(delay = 650) { return productionScheduleOverviewCacheCheck(delay); }', checkSource,
     'function checkOverviewCache(force = false) { overviewCheckCalls++; return productionCheckOverviewCache(force); }',
@@ -159,8 +171,9 @@ function makeHarness(options = {}) {
       '-1': { cursor: globalThis.initialCursor, phase: 'idle', paused: false, ended: false, failed: false, lastAttempt: -Infinity, noProgress: 0, triggerWaits: 0, resourceErrors: 0, totalAttempts: 0, sourceLoading: false, loadingNode: null, slotAttempts: new Map() },
       '1': { cursor: globalThis.initialCursor, phase: 'idle', paused: false, ended: false, failed: false, lastAttempt: -Infinity, noProgress: 0, triggerWaits: 0, resourceErrors: 0, totalAttempts: 0, sourceLoading: false, loadingNode: null, slotAttempts: new Map() }
     };
-    const collection = { scope: globalThis.scope, slots: [globalThis.slot] };
-    const overviewItems = [{ key: 'pending-slot', slotKey: 'pending-slot', slotNode: globalThis.slot.node, entry: null, thumb: '' }];
+    const collection = { scope: globalThis.scope, slots: expandingWrapper ? [globalThis.slot, tailSlot] : [globalThis.slot] };
+    const overviewItems = [{ key: 'pending-slot', slotKey: 'pending-slot', slotNode: globalThis.slot.node,
+      entry: expandingWrapper ? entries.at(-1) : null, thumb: '' }];
     const overviewBandSize = 1;
     function captureOverviewAnchor() { return null; }
     function clearOverviewPress() {}
@@ -176,7 +189,7 @@ function makeHarness(options = {}) {
     function overviewEdgeDistance() { return 0; }
     function returnFeedback() {}
     function storageChanged() {}
-    function sourcePosition() { return scanScroller.scrollTop; }
+    function sourcePosition() { return scanScroller ? scanScroller.scrollTop : window.scrollY; }
     function scanSlotPending(item, side) { return Boolean(item?.pending || (item?.slotKey && (scanStates[side].slotAttempts.get(item.slotKey) || 0) < 3)); }
     function overviewSlotPending(item, side) { return Boolean(item && !item.entry && item.slotKey && (scanStates[side].slotAttempts.get(item.slotKey) || 0) < 3); }
     function overviewCacheWindow() { return { start: 0, end: 0, first: 0, last: 0, countBefore: 0, countAfter: 0, before: 0, after: 0 }; }
@@ -191,7 +204,6 @@ function makeHarness(options = {}) {
     function scanSourceFailureCount() { return 0; }
     function explicitScanBoundary() { return false; }
     ${viewerFunction('scanRefreshDue')}
-    function scrollSourceTo(position) { scanScroller.scrollTop = position; return sourcePosition(); }
     function restorePageCoordinates() {
       globalThis.window.scrollTo({ left: pagePosition.x, top: pagePosition.y });
       for (const item of pagePosition.elements) if (item.node.isConnected) item.node.scrollTo({ top: item.top, left: item.left });
@@ -200,7 +212,9 @@ function makeHarness(options = {}) {
     function rememberSourceAnchors() {}
     function refresh() {
       refreshCount++;
-      if (globalThis.sourceProgress && refreshCount === 1) {
+      const progress = expandingWrapper ? globalThis.atFeedTrigger() && entries.length === 2
+        : globalThis.sourceProgress && refreshCount === 1;
+      if (progress) {
         const discovered = { key: 'https://img.example.test/source-arrived-during-scan.jpg',
           sources: ['https://img.example.test/source-arrived-during-scan.jpg'], thumb: 'https://img.example.test/source-arrived-during-scan.jpg' };
         entries.splice(0, entries.length, ...lens.gallery.mergeEntries(entries, [discovered], 1));
@@ -333,6 +347,18 @@ test('a completed segment still commits its cursor and one unresolved-slot attem
   assert.notEqual(state.cursor, 300, 'successful segment progress commits its temporary scan cursor');
   assert.equal(state.sourcePosition, 500, 'the page itself is restored after the isolated scan');
   assert.equal(state.slotAttempts, 1);
+});
+
+test('forward scanning reveals a long document feed tail past a non-overflowing wrapper', async () => {
+  const fixture = makeHarness({ abortOnTimer: false, expandingWrapper: true, seedEntries: true, initialCursor: 73 });
+  await fixture.runSegment(1);
+  assert.ok(fixture.snapshot().cursor > 4500, 'already discovered cards do not use up the scan budget');
+  const next = await fixture.runSegment(1);
+  const state = fixture.snapshot();
+  assert.equal(next.semanticProgress, true, 'an image is exposed only after the document viewport reaches the trigger');
+  assert.equal(state.entries.length, 3);
+  assert.equal(state.rootPageY, 73, 'scanning restores the original document offset');
+  assert.equal(state.activeScrollerPosition, 500, 'the expanding wrapper is never used as a scrollport');
 });
 
 test('overview exit aborts scanning without scheduling another cache pass', async () => {
