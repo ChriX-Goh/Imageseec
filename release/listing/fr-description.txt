@@ -1,10 +1,12 @@
-Ouvrez une image d’un clic droit ou avec Ctrl + clic. Imageseec remplit l’onglet avec une visionneuse inspirée des commandes de Photoshop et d’ACDSee.
+Une visionneuse d’images du Web inspirée des commandes de Photoshop et d’ACDSee.
 
-Comparez deux images côte à côte. Faites glisser le séparateur, zoomez et déplacez les deux images ensemble, ou verrouillez-en une pendant que vous parcourez les autres.
+Nouveautés de la version 2.0
+Comparaison synchronisée, galerie de vignettes défilante et meilleure détection des images chargées au défilement sur les pages compatibles.
 
-Appuyez sur G pour ouvrir la galerie en mosaïque. Défilez verticalement ou horizontalement, ajustez la taille des vignettes et cliquez sur une image. Dans les galeries compatibles, Imageseec repère d’autres images lorsque la page les charge.
-
-Utilisez Alt + molette pour zoomer, Maj + molette par pas de 1 %, ou maintenez le bouton gauche pour agrandir temporairement. Échap vous ramène sur la page près de l’image consultée.
+Pour commencer
+1. Ouvrez une image dans Imageseec depuis le menu du clic droit, ou utilisez Ctrl + clic.
+2. Parcourez les images proches avec la molette ou les flèches. Appuyez sur G pour ouvrir la galerie et cliquez sur une vignette.
+3. Utilisez Alt + molette pour zoomer, Maj + molette par pas de 1 %. Maintenez le bouton gauche pour agrandir temporairement. Échap vous ramène près de l’image consultée.
 
 L’interface est disponible en 11 langues. Les réglages restent dans le navigateur et les images sont chargées depuis leurs sources d’origine. Aucun compte Imageseec ni analyse d’utilisation. La compatibilité varie selon le site.
 

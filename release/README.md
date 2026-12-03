@@ -1,6 +1,6 @@
 # Imageseec store submission files
 
-- `listing/`: Localized titles, summaries and full descriptions for all 11 supported locales.
+- `listing/`: Localized titles, summaries and full descriptions for all 11 supported locales. Each description includes the product introduction, latest user-visible changes and quick-start instructions. See [the field map](../docs/STORE-LISTING.md).
 - `assets/`: store icon, optional promotional art and desktop product screenshots. Screenshots must come from the final 2.0 build and use generated or author-owned imagery without third-party site branding.
 - `reviewer-instructions.txt`: account-free feature review steps.
 - `web/privacy.html`: generated mirror of the canonical policy in the repository root, `PRIVACY.md`.

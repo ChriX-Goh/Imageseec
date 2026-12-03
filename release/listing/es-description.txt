@@ -1,10 +1,12 @@
-Abre una imagen con el botón derecho o con Ctrl + clic. Imageseec llena el área de la pestaña con un visor inspirado en los controles de Photoshop y ACDSee.
+Un visor de imágenes web inspirado en los controles de Photoshop y ACDSee.
 
-Compara dos imágenes en paralelo. Arrastra el separador, amplía y desplaza ambas a la vez, o fija una mientras recorres las demás.
+Novedades de la versión 2.0
+Comparación sincronizada, galería de miniaturas desplazable y mejor detección de imágenes que se cargan al desplazarse por páginas compatibles.
 
-Pulsa G para abrir la galería de mosaicos. Desplázala en vertical u horizontal, ajusta el tamaño de las miniaturas y haz clic en una para verla. En galerías compatibles, Imageseec detecta más imágenes a medida que la página las carga.
-
-Usa Alt + rueda para ampliar, Mayús + rueda para ajustar en pasos del 1 % o mantén pulsado el botón izquierdo para ampliar temporalmente. Pulsa Esc para volver a la página, cerca de la imagen que estabas viendo.
+Primeros pasos
+1. Haz clic derecho en una imagen y ábrela con Imageseec, o usa Ctrl + clic.
+2. Recorre las imágenes cercanas con la rueda o las flechas. Pulsa G para abrir la galería y haz clic en una miniatura.
+3. Usa Alt + rueda para cambiar el zoom, o Mayús + rueda para ajustarlo en pasos del 1 %. Mantén pulsado el botón izquierdo para ampliar temporalmente. Pulsa Esc para volver a la página cerca de la imagen.
 
 La interfaz está disponible en 11 idiomas. Los ajustes permanecen en el navegador y las imágenes se cargan desde sus servidores de origen. Imageseec no requiere cuenta ni usa análisis de uso. La compatibilidad depende del sitio.
 

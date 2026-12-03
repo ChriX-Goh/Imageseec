@@ -1,10 +1,12 @@
-Öffne ein Webbild per Rechtsklick oder Strg + Klick. Imageseec füllt den Browser-Tab mit einer Bildansicht, deren Bedienung von Photoshop und ACDSee inspiriert ist.
+Ein Bildbetrachter für Webseiten mit den von Photoshop und ACDSee vertrauten Bedienweisen.
 
-Vergleiche zwei Bilder nebeneinander. Ziehe den Trenner, zoome und verschiebe beide Bilder synchron oder fixiere eines und blättere im anderen weiter.
+Neu in 2.0
+Synchroner Bildvergleich, scrollbare Miniaturgalerie und verbesserte Erkennung nachgeladener Bilder auf unterstützten Seiten.
 
-Mit G öffnest du die Galerie. Scrolle vertikal oder horizontal, ändere die Größe der Miniaturen und klicke auf ein Bild, um es anzusehen. Bei erkannten Galerien findet Imageseec weitere Bilder, sobald die Seite sie lädt.
-
-Zoome mit Alt + Mausrad oder nutze Umschalt + Mausrad für 1%-Schritte. Halte die linke Maustaste zum vorübergehenden Vergrößern. Mit Esc gelangst du auf der Webseite wieder in die Nähe des zuletzt betrachteten Bildes.
+Erste Schritte
+1. Klicke mit der rechten Maustaste auf ein Bild und öffne es mit Imageseec. Alternativ kannst du Strg + Klick verwenden.
+2. Blättere mit dem Mausrad oder den Pfeiltasten. Öffne die Galerie mit G und klicke auf eine Miniatur.
+3. Zoome mit Alt + Mausrad, mit Umschalt + Mausrad in 1%-Schritten. Halte die linke Maustaste zum kurzzeitigen Vergrößern. Mit Esc gelangst du zum betrachteten Bild auf der Seite zurück.
 
 Die Oberfläche unterstützt 11 Sprachen. Einstellungen bleiben im Browser und Bilder werden von ihren ursprünglichen Quellen geladen. Imageseec erfordert kein Konto und verwendet keine Nutzungsanalyse. Die Kompatibilität hängt von der Website ab.
 

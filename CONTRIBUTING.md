@@ -29,4 +29,4 @@ npm install --no-save --package-lock=false sharp
 node tests/build-icons.cjs
 ```
 
-Release notes and preparation: [release checklist](docs/RELEASE.md), [store copy](docs/STORE-LISTING.md), [verification record](tests/QA.md).
+See the [technical changelog](CHANGELOG.md), [release checklist](docs/RELEASE.md), [store field map](docs/STORE-LISTING.md) and [verification record](tests/QA.md).

@@ -14,12 +14,12 @@
     ],
     "frameworks": [],
     "description": "Imageseec 是一款 Chrome Manifest V3 图片查看扩展，提供单图浏览、双图对照、自适应全览、通用懒加载触发、独立缩略图预缓存、鼠标拖拽和关闭后返回原网页当前图片位置。",
-    "analyzedAt": "2026-12-03T16:18:56.110Z",
+    "analyzedAt": "2026-12-03T16:48:17.925Z",
     "gitCommitHash": "71f4319cb9b7a55b680f302c6ef646a54624688c",
     "versionName": "2.0"
   },
   "sourceState": {
-    "trackedAndUntrackedFiles": 113,
+    "trackedAndUntrackedFiles": 114,
     "hashAlgorithm": "sha256-utf8-lf",
     "graphFreshnessCommand": "node scripts/graph-freshness.cjs",
     "versionName": "2.0",
@@ -73,7 +73,7 @@
         "extension"
       ],
       "complexity": "complex",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -139,8 +139,8 @@
       "name": "context",
       "filePath": "tests/unit.cjs",
       "lineRange": [
-        177,
-        177
+        180,
+        180
       ],
       "summary": "创建隔离 VM、模拟浏览器语言与图片 DOM，装载图库和设置模块供单元回归使用。",
       "tags": [
@@ -149,7 +149,7 @@
         "gallery"
       ],
       "complexity": "moderate",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -158,8 +158,8 @@
       "name": "albumFixture",
       "filePath": "tests/unit.cjs",
       "lineRange": [
-        1740,
-        1740
+        1743,
+        1743
       ],
       "summary": "构造带语义容器、重复卡片和图片节点的图库夹具，用于测试分组、顺序与边界条件。",
       "tags": [
@@ -168,7 +168,7 @@
         "dom-simulation"
       ],
       "complexity": "simple",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -177,8 +177,8 @@
       "name": "background",
       "filePath": "tests/unit.cjs",
       "lineRange": [
-        2551,
-        2551
+        2554,
+        2554
       ],
       "summary": "模拟 Chrome storage、runtime、contextMenus、scripting 和 tabs API，以验证后台消息路由。",
       "tags": [
@@ -188,7 +188,7 @@
         "message-routing"
       ],
       "complexity": "moderate",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -204,7 +204,7 @@
         "release"
       ],
       "complexity": "simple",
-      "sourceHash": "5317c505b0d2dcd1c0cdd970f1b0d7e44fbaa2ae45ec6f948931898b3857bddc",
+      "sourceHash": "e8cacec6ec5c38f838bb861e2ebb2df067e777322c13028248cb20475707d10c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -228,7 +228,7 @@
       "type": "document",
       "name": "README.md",
       "filePath": "README.md",
-      "summary": "介绍 Imageseec 功能与当前开发源码版本。",
+      "summary": "为开发者提供扩展加载步骤、模块入口、交互参考、权限边界和验证链接。",
       "tags": [
         "documentation",
         "entry-point",
@@ -237,7 +237,22 @@
         "compatibility"
       ],
       "complexity": "moderate",
-      "sourceHash": "3ffa68d19f7710f9ee6a29de15df1cbf00a40135cc6f8ea48999a62063365da7",
+      "sourceHash": "0ade121fb960899b5b037e48d4a5c8e51e1f6627b5a047288fece0c4d4f0141d",
+      "sourceHashAlgorithm": "sha256-utf8-lf"
+    },
+    {
+      "id": "document:CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "CHANGELOG.md",
+      "summary": "按正式发布版本记录面向维护者的行为、实现和权限变更。",
+      "tags": [
+        "documentation",
+        "release",
+        "changelog"
+      ],
+      "complexity": "simple",
+      "sourceHash": "83df419ef943e2af8d928cc9bf2c0e650f6f7a6c1bcd59c646f29d5bd4beb076",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -410,7 +425,7 @@
         "publishing"
       ],
       "complexity": "simple",
-      "sourceHash": "95bd768ab9a6eeb957217604240f34a36ec97fffeb9d6f7b0f55a10e9be799ed",
+      "sourceHash": "7587342e53b014ae0edf3a0c144315f0200f34c6ac4680973245225c66b678a3",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -449,14 +464,14 @@
       "type": "document",
       "name": "STORE-LISTING.md",
       "filePath": "docs/STORE-LISTING.md",
-      "summary": "整理英语与简体中文商店文案、单一用途、权限理由、数据披露和截图素材规范。",
+      "summary": "映射商店的简短说明、各语种详情、更新亮点、上手步骤和审核字段。",
       "tags": [
         "store-listing",
         "permissions",
         "privacy"
       ],
       "complexity": "moderate",
-      "sourceHash": "e9c0146994d0e9f65e793ca11a7357adbdcd9dc4548222c542eeb2161b989c1f",
+      "sourceHash": "48636ad7cad6cc0a714428800cd4f3d9ed7e48a4a836aacaeb6d6a663b63371d",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -471,7 +486,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "00627366170ae3f3a6cc92b1b09b9d1706ce9352a0210b22047d48efc48bb160",
+      "sourceHash": "87dc31b88877d067b4747038164725db48841f7ba990ab8b8bb501367ade6a02",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -516,7 +531,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "a82993437b35984377161c17ee78cd2363f1144cc6fcd917e07367bca1f46b68",
+      "sourceHash": "a7d2ba8e802e59507143a8a2b9cf6318ee505c11a9789f7f260abccb9899de48",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -561,7 +576,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "06cba02d3976b350f1894881fec4b18c3dd71e854c414cebec4771bf560c0b8b",
+      "sourceHash": "e19050e2b2976ec8dbaca43be951c23d58fd55205b346528778bc2e605d24b30",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -606,7 +621,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "964a106f3289f04be3523019210caa388c702a74826dc767bff7dbd14b13b9ce",
+      "sourceHash": "97f2ed99f959163f5b14a6ca68df3be656857b9d9852b9b6c6c474f92851045a",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -651,7 +666,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "0f7c0d16c49a7d393515742f46d16c0860e3ab9b62120c5f10bea1f02f117f25",
+      "sourceHash": "81e5a70d73301b314f93d97eca77f271869dad177c1e56ba176192024cf2886b",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -696,7 +711,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "90801c725b250d99db40a02dd63a6ef65438dfd0dfb35a5177440de18033a61d",
+      "sourceHash": "8f525a37737ca8370e6edec4ff4f3acbed25f75a2c9a596c23ed9eda1753f951",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -741,7 +756,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "e9770f5a09197baa71446f4f0d1cdad70f116551f716bd21683bd45cb18610c7",
+      "sourceHash": "db4b532716505f742a7563d355767b02914295af01a99c0258d577e90fea437c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -788,7 +803,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "193f14643baf33963f30b33de0321e47228a392900eee5f03c6b4c0cf6025d75",
+      "sourceHash": "c175ef8839d08f2dafd5faf60315a2bf38f96f009400e6b8717b6aac48d83a32",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -836,7 +851,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "1a6415cb85b5a377db378f285b4c699fc1ebdf41fde311d5b04b63d20c7313b4",
+      "sourceHash": "dc6e70a7751d1c6279fa811f4bbb75d914709ab4462c0f9c44dda972f2033544",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -884,7 +899,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "a5a85d5dba6d8dd326e5701047697dc7ad317e762f78ab6da7abfbda32c9005d",
+      "sourceHash": "c5f16e09ee11717536d193b3d58befb157a1ec3c27a7b3f97349bdfb988f8f13",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -932,7 +947,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "efa46d61689a47a4dba4020e36b00fb474ffa03cd1ae10e594df3404b0ca6ffe",
+      "sourceHash": "29575bf3d0aff155569e4c9d7ed7d9f8fabe76dfd1ca409cdbf50a01646e2115",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1407,7 +1422,7 @@
         "privacy-document"
       ],
       "complexity": "simple",
-      "sourceHash": "e6e9cebd0a259eec046d2cad459792dc92e3947ac44f2de681bc2887317d927e",
+      "sourceHash": "afcd8a229edf4db5b18e76223b596b8869c596f354816acb52ad7b670daa2d00",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1422,7 +1437,7 @@
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "9bc705f796124ad502d8ae170a2ed30c79d581582dfa1e64af60315027fd2712",
+      "sourceHash": "46d50fc5aa5748e680da724b6deefe3bfd7e55920db8b60b18282e1dba0ea844",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2263,7 +2278,7 @@
         "allowlist"
       ],
       "complexity": "simple",
-      "sourceHash": "2333c12ac0c2499fa37e2b99a135a3936b21de9e75cc521d54a0b039ce1732ad",
+      "sourceHash": "e75e2381e361b3fc7e23a022387d0d6f15177be6c58a439469dba237bfe15bec",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5759,7 +5774,7 @@
         "gallery-order"
       ],
       "complexity": "moderate",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5778,7 +5793,7 @@
         "all-hit-fast-path"
       ],
       "complexity": "simple",
-      "sourceHash": "c23dd017f167f0387abb284dbced02de31711c7b5d740f4a36e680c0d7162ce5",
+      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -12363,6 +12378,38 @@
       "direction": "forward",
       "weight": 0.8,
       "description": "检查生产合并逻辑在扫描中止前后保留既有及新增条目。"
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:CHANGELOG.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1,
+      "description": "从源码入口链接到正式版本技术变更。"
+    },
+    {
+      "source": "document:docs/STORE-LISTING.md",
+      "target": "document:CHANGELOG.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1,
+      "description": "将长期技术发布历史与商店用户可见更新说明对应。"
+    },
+    {
+      "source": "document:CHANGELOG.md",
+      "target": "document:docs/ARCHITECTURE.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1,
+      "description": "为正式版本变更提供结构和实现层级。"
+    },
+    {
+      "source": "document:CHANGELOG.md",
+      "target": "document:tests/QA.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1,
+      "description": "通过公开的通用验证记录解释覆盖范围。"
     }
   ],
   "layers": [
@@ -12508,7 +12555,8 @@
         "document:docs/RELEASE.md",
         "document:docs/ROADMAP.md",
         "document:docs/STATUS.zh-CN.md",
-        "document:docs/STORE-LISTING.md"
+        "document:docs/STORE-LISTING.md",
+        "document:CHANGELOG.md"
       ]
     },
     {
@@ -12687,7 +12735,8 @@
         "document:docs/ROADMAP.md",
         "file:tests/package.py",
         "file:scripts/graph-freshness.cjs",
-        "document:release/README.md"
+        "document:release/README.md",
+        "document:CHANGELOG.md"
       ]
     }
   ]

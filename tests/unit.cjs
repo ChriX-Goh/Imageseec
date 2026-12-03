@@ -89,12 +89,15 @@ test('2.0 store listings exist for all UI locales and fit Chrome text limits', (
   }
   const copy = [];
   for (const locale of locales) {
+    const messages = JSON.parse(source(`_locales/${locale}/messages.json`));
     const title = source(`release/listing/${locale}-title.txt`).trim();
     const summary = source(`release/listing/${locale}-summary.txt`).trim();
     const description = source(`release/listing/${locale}-description.txt`).trim();
     assert.ok(title.length > 0 && title.length <= 75, `${locale} title length`);
     assert.ok(summary.length > 0 && summary.length <= 132, `${locale} summary length`);
     assert.ok(description.length > 0 && description.length <= 16000, `${locale} description length`);
+    assert.equal(title, messages.extName.message, `${locale} store title matches manifest`);
+    assert.equal(summary, messages.extDescription.message, `${locale} store summary matches manifest`);
     copy.push(title, summary, description);
   }
   assert.doesNotMatch(copy.join('\n'), /https?:\/\//i);
@@ -2541,7 +2544,7 @@ test('gallery discovery uses structural data rather than host dispatch or propri
 
 test('product descriptions omit development endpoints and retain independent product positioning', () => {
   for (const file of ['README.md','PRIVACY.md','docs/STORE-LISTING.md', ...locales.map(locale => `release/listing/${locale}-description.txt`)]) assert.doesNotMatch(source(file), /127\.0\.0\.1|localhost|18766|node tests\//i, file);
-  for (const file of ['README.md','docs/STORE-LISTING.md']) {
+  for (const file of ['README.md','release/listing/en-description.txt']) {
     assert.match(source(file), /Photoshop/); assert.match(source(file), /ACDSee/);
     assert.match(source(file), /not affiliated|no affiliation/);
   }

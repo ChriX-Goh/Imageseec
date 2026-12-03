@@ -1,10 +1,14 @@
-Open a webpage image with a right-click or Ctrl + click. Imageseec fills the browser tab with a photo viewer inspired by the familiar controls of Photoshop and ACDSee.
+Open a photo without leaving the page. Imageseec lets you browse nearby images, inspect details, and keep two pictures in view while you compare them. The controls are inspired by Photoshop and ACDSee.
 
-Compare two images side by side. Drag the divider, zoom and pan both images together, or lock one image while you browse the others.
+What's new in 2.0
+• Side-by-side comparison with an adjustable divider. Zoom and pan both images together, or lock one while you browse the other.
+• A thumbnail gallery you can scroll vertically or horizontally, with adjustable thumbnail size.
+• Improved discovery of images that load as you scroll on supported pages.
 
-Press G to open a masonry gallery. Browse thumbnails vertically or horizontally, adjust their size, and click an image to view it. On supported galleries, Imageseec discovers additional images as the page loads them.
-
-Use Alt + wheel to zoom, Shift + wheel for 1% steps, or hold the left mouse button to magnify temporarily. Press Esc to return to the source page near the image you were viewing.
+Quick start
+1. Right-click an image and choose Open with Imageseec, or Ctrl-click the image.
+2. Scroll or use the arrow keys to browse nearby images. Press G for the gallery and click any thumbnail to open it.
+3. Use Alt + wheel to zoom, Shift + wheel for 1% steps, or hold the left mouse button for a temporary closer look. Press Esc to return near the image you were viewing.
 
 Imageseec offers 11 interface languages. Preferences stay in your browser, and images load from their existing hosts. No Imageseec account or analytics. Compatibility varies by website.
 

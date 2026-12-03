@@ -13,7 +13,7 @@ archive.parent.mkdir(exist_ok=True)
 files = [
     'manifest.json', 'locale-catalogs.js', 'i18n.js', 'background.js', 'settings.js', 'controls.js', 'preferences.js', 'gallery.js', 'viewer.js', 'quick-open.js',
     'options.html', 'options.css', 'options.js', 'standalone.html', 'standalone.js',
-    'README.md', 'PRIVACY.md', 'LICENSE',
+    'PRIVACY.md', 'LICENSE',
 ]
 files += sorted(set(manifest['icons'].values()))
 files += sorted(p.relative_to(root).as_posix() for p in (root / '_locales').glob('*/messages.json'))

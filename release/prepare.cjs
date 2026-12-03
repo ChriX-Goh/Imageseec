@@ -7,18 +7,11 @@ const root = path.resolve(__dirname, '..');
 const here = __dirname;
 const write = (file, value) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, value); };
 const escape = value => value.replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
-const doc = fs.readFileSync(path.join(root, 'docs/STORE-LISTING.md'), 'utf8');
-const section = title => doc.split(`## ${title}\n`)[1].split('\n## ')[0].trim();
-const english = [section('English title'), section('English short description'), section('English full description')];
 for (const locale of fs.readdirSync(path.join(root, '_locales'))) {
   const messages = JSON.parse(fs.readFileSync(path.join(root, '_locales', locale, 'messages.json'), 'utf8'));
-  write(path.join(here,`listing/${locale}-title.txt`), 'Imageseec\n');
+  write(path.join(here,`listing/${locale}-title.txt`), messages.extName.message + '\n');
   write(path.join(here,`listing/${locale}-summary.txt`), messages.extDescription.message + '\n');
 }
-write(path.join(here,'listing/en-title.txt'), english[0] + '\n');
-write(path.join(here,'listing/en-summary.txt'), english[1] + '\n');
-write(path.join(here,'listing/en-description.txt'), english[2] + '\n');
-write(path.join(here,'listing/zh_CN-description.txt'), section('简体中文商店文案').split('### 详细介绍\n')[1].trim() + '\n');
 const policy = fs.readFileSync(path.join(root,'PRIVACY.md'),'utf8').replace(/^\uFEFF/,'').trim();
 const content = policy.split(/\n\s*\n/).map(block => {
   if (block.startsWith('# ')) return `<h1>${escape(block.slice(2))}</h1>`;

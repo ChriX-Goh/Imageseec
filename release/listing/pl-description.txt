@@ -1,10 +1,12 @@
-Kliknij obraz prawym przyciskiem lub użyj Ctrl + kliknięcie. Imageseec otworzy przeglądarkę obrazów w obszarze karty, z obsługą inspirowaną programami Photoshop i ACDSee.
+Przeglądarka obrazów ze stron internetowych, inspirowana obsługą programów Photoshop i ACDSee.
 
-Porównuj dwa obrazy obok siebie. Przeciągaj separator, powiększaj i przesuwaj oba obrazy jednocześnie albo zablokuj jeden i przeglądaj pozostałe w drugim panelu.
+Nowości w wersji 2.0
+Zsynchronizowane porównywanie, przewijana galeria miniatur i sprawniejsze wykrywanie obrazów ładowanych podczas przewijania obsługiwanych stron.
 
-Naciśnij G, aby otworzyć mozaikę. Przewijaj w pionie lub poziomie, zmieniaj rozmiar miniatur i kliknij obraz, aby go zobaczyć. W obsługiwanych galeriach Imageseec wykrywa kolejne obrazy ładowane przez stronę.
-
-Użyj Alt + kółko myszy, aby zmienić powiększenie, lub Shift + kółko, aby regulować je co 1%. Przytrzymaj lewy przycisk myszy, aby chwilowo powiększyć. Esc przywraca stronę w pobliżu oglądanego obrazu.
+Szybki start
+1. Otwórz obraz w Imageseec z menu kontekstowego lub kliknij go z wciśniętym Ctrl.
+2. Użyj kółka lub strzałek, aby przejść do sąsiednich obrazów. Klawisz G otwiera galerię. Kliknij miniaturę, aby ją wyświetlić.
+3. Alt + kółko zmienia powiększenie, a Shift + kółko reguluje je co 1%. Przytrzymaj lewy przycisk, aby chwilowo powiększyć. Esc wraca w pobliże oglądanego obrazu.
 
 Interfejs jest dostępny w 11 językach. Ustawienia pozostają w przeglądarce, a obrazy są pobierane z ich pierwotnych źródeł. Nie potrzeba konta Imageseec i nie ma analityki użycia. Zgodność zależy od witryny.
 

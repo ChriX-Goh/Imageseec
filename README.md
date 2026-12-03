@@ -1,12 +1,8 @@
 # Imageseec
 
-See the [build record](docs/BUILDS.md) and [verification status](docs/STATUS.zh-CN.md).
+A Chrome Manifest V3 extension that opens an image viewer in the selected tab and frame. The same gallery model powers single-image navigation, side-by-side comparison and a masonry overview. Desktop-style controls draw on viewing conventions familiar to Photoshop and ACDSee users.
 
-A Chrome Manifest V3 image viewer with single-image browsing, side-by-side comparison, an adaptive masonry overview, temporary magnification, free panning and a compact zoom ruler.
-
-Designed around the desktop viewing habits familiar to Photoshop and ACDSee users: temporary magnification, precise zoom, direct panning and quick image browsing, brought to the browser. Imageseec uses its own controls and does not reproduce every shortcut from either application.
-
-The UI supports English, Simplified Chinese (China), Traditional Chinese (Taiwan), Japanese, Korean, German, French, Spanish, Russian, Ukrainian and Polish. It follows Chrome's UI language by default, or you can choose a language in the settings; unsupported browser languages use English. See [localization](docs/LOCALIZATION.md). The project is licensed under [MIT](LICENSE).
+See the [changelog](CHANGELOG.md) for release changes, the [build record](docs/BUILDS.md) for candidate versions, and the [verification status](docs/STATUS.zh-CN.md) for test evidence. The project is licensed under [MIT](LICENSE).
 
 ## Install for development
 
@@ -15,9 +11,20 @@ The UI supports English, Simplified Chinese (China), Traditional Chinese (Taiwan
 3. Select **Load unpacked** and choose the directory containing `manifest.json`.
 4. Right-click a webpage image and choose **Open with Imageseec**, or use **Ctrl + left-click**.
 
-No build step, desktop helper or background server is required. Keep the unpacked directory in place. To apply a local update, reload the extension and refresh the webpages where you want to use its shortcut. Existing settings remain in local Chrome storage.
+Chrome can load the JavaScript and static assets directly. After editing the extension, reload it in Chrome and refresh the page used for testing. Settings remain in the browser's local extension storage.
 
-## Controls
+## Source map
+
+| Area | Entry points |
+| --- | --- |
+| Image activation and frame routing | `quick-open.js`, `background.js`, `standalone.js` |
+| Gallery scope, source identity and deduplication | `gallery.js` |
+| Viewer, comparison and source-scroll lifecycle | `viewer.js`, `controls.js` |
+| Settings and 11 UI catalogs | `settings.js`, `preferences.js`, `options.js`, `_locales/` |
+
+See [contributing](CONTRIBUTING.md) for tests and packaging, [architecture](docs/ARCHITECTURE.md) for the graph, and [localization](docs/LOCALIZATION.md) for catalog maintenance.
+
+## Interaction reference
 
 | Action | Control |
 | --- | --- |
@@ -38,7 +45,7 @@ No build step, desktop helper or background server is required. Keep the unpacke
 | Alignment and spacing | Choose automatic, vertical or horizontal alignment; set gaps from 0–48 px (default 12 px) |
 | Overview thumbnail cache | Automatic silently preloads one visual band before and two after; moving toward the beginning expands the before buffer to two bands. Each side can use an independent custom count |
 | Choose image mode | 1 selects single-image view; 2 selects comparison; in overview, use the focused or central thumbnail |
-| Return from an overview selection | Press G or click the overview button |
+| Switch between image view and overview | Press G. Clicking a thumbnail opens that image in the current single or comparison mode |
 | Leave the viewer | Esc or the close button returns immediately to the current source image or overview center with a brief shrink-and-outline cue. Double-clicking in single or split view also exits when enabled |
 | Clean overview | Hide thumbnail borders and captions in settings |
 | Change thumbnail size | Use the overview ruler or Alt + wheel (Shift + wheel for 1% steps); click the percentage to reset to 100% |
@@ -46,7 +53,6 @@ No build step, desktop helper or background server is required. Keep the unpacke
 | Fit without enlarging | 0 |
 | First / last image | Home / End |
 | Browser fullscreen | F or fullscreen button |
-| Close | Esc or the close button exits every mode and returns to the current image on the page |
 
 The initial view preserves aspect ratio, fits the webpage viewport and never enlarges beyond the original image size. Manual fit-page mode can enlarge small images. The default view leaves the browser tabs and address bar visible; browser fullscreen is requested only through F or the fullscreen button.
 
