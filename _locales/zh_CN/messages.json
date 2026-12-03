@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "自动隐藏工具栏"
+  },
+  "overviewSize": {
+    "message": "缩略图大小"
+  },
+  "overviewSizeReset": {
+    "message": "恢复缩略图大小至 100%"
+  },
+  "overviewSizeTo": {
+    "message": "缩略图大小设为 $arg1$%",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "前方"
+  },
+  "overviewLater": {
+    "message": "后方"
+  },
+  "overviewStart": {
+    "message": "已到图库开头"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "查看网页图片，支持相邻切图、缩放、自由拖拽和缩略图预览。"
+    "message": "查看网页图片，双图并排对照，滚动浏览瀑布流缩略图。"
   },
   "settingsTitle": {
     "message": "Imageseec 设置"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "自动（跟随浏览器）"
+  },
+  "compareStepSingle": {
+    "message": "逐张切换"
+  },
+  "overviewEnd": {
+    "message": "已到图库末尾"
+  },
+  "overviewTitle": {
+    "message": "图片全览"
+  },
+  "leftPane": {
+    "message": "左侧图片"
+  },
+  "singleView": {
+    "message": "切换单图查看"
+  },
+  "overviewLoading": {
+    "message": "正在加载更多图片…"
+  },
+  "compareSection": {
+    "message": "双图对照"
+  },
+  "splitView": {
+    "message": "切换双图对照"
+  },
+  "dividerMin": {
+    "message": "单栏最小宽度"
+  },
+  "overviewCache": {
+    "message": "阅览预缓存"
+  },
+  "overviewCacheBefore": {
+    "message": "前方缩略图"
+  },
+  "overviewCacheAfter": {
+    "message": "后方缩略图"
+  },
+  "overviewCacheAuto": {
+    "message": "自动"
+  },
+  "overviewCacheCustom": {
+    "message": "自定义"
+  },
+  "rightPane": {
+    "message": "右侧图片"
+  },
+  "compareStep": {
+    "message": "切换步长"
+  },
+  "exitOverview": {
+    "message": "返回图片查看"
+  },
+  "unlockPane": {
+    "message": "解除固定"
+  },
+  "overviewView": {
+    "message": "打开全览模式"
+  },
+  "lockPane": {
+    "message": "固定面板"
+  },
+  "overviewSection": {
+    "message": "全览模式"
+  },
+  "compareStepPair": {
+    "message": "每次两张"
+  },
+  "resetDivider": {
+    "message": "重置中线"
+  },
+  "overviewDirection": {
+    "message": "阅览方向"
+  },
+  "overviewVertical": {
+    "message": "上下阅览"
+  },
+  "overviewHorizontal": {
+    "message": "左右阅览"
+  },
+  "overviewClean": {
+    "message": "隐藏边框和描述"
+  },
+  "overviewAlignment": {
+    "message": "对齐方式"
+  },
+  "alignmentAuto": {
+    "message": "自动"
+  },
+  "alignmentVertical": {
+    "message": "按列宽"
+  },
+  "alignmentHorizontal": {
+    "message": "按行高"
+  },
+  "overviewGap": {
+    "message": "图片间距"
+  },
+  "overviewPaused": {
+    "message": "暂未发现更多，滚动重试"
+  },
+  "overviewScanFailed": {
+    "message": "扫描失败，滚动重试"
+  },
+  "overviewWaitingTrigger": {
+    "message": "正在等待网页触发图片加载…"
+  },
+  "overviewThumbFailed": {
+    "message": "部分缩略图加载失败；滚动或拖动可重试。"
+  },
+  "overviewDiscovering": {
+    "message": "正在查找更多图片…"
+  },
+  "overviewSourceFailed": {
+    "message": "网页图片加载失败；滚动或拖动可重试。"
+  },
+  "prefGeneral": {
+    "message": "通用"
+  },
+  "prefImage": {
+    "message": "图片"
+  },
+  "prefCompare": {
+    "message": "双图"
+  },
+  "prefOverview": {
+    "message": "阅览"
   }
 }

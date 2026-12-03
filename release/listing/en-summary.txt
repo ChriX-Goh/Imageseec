@@ -1,1 +1,1 @@
-View webpage images with gallery navigation, zoom, free panning and thumbnail previews.
+View webpage images, compare them side by side, and browse a scrollable thumbnail gallery.

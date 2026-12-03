@@ -1,1 +1,1 @@
-Ve imágenes web con navegación, zoom, desplazamiento libre y miniaturas.
+Abre imágenes web, compáralas en paralelo y explora miniaturas en una galería desplazable.

@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "Masquer automatiquement la barre d’outils"
+  },
+  "overviewSize": {
+    "message": "Taille des vignettes"
+  },
+  "overviewSizeReset": {
+    "message": "Rétablir la taille des vignettes à 100 %"
+  },
+  "overviewSizeTo": {
+    "message": "Régler la taille des vignettes à $arg1$ %",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "Avant"
+  },
+  "overviewLater": {
+    "message": "Après"
+  },
+  "overviewStart": {
+    "message": "Début de la galerie"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "Visionnez les images du Web avec navigation, zoom, déplacement libre et miniatures."
+    "message": "Affichez les images du Web, comparez-les côte à côte et parcourez une galerie défilante."
   },
   "settingsTitle": {
     "message": "Paramètres Imageseec"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "Automatique (navigateur)"
+  },
+  "compareStepSingle": {
+    "message": "Une image"
+  },
+  "overviewEnd": {
+    "message": "Fin de la galerie"
+  },
+  "overviewTitle": {
+    "message": "Vue d’ensemble des images"
+  },
+  "leftPane": {
+    "message": "Image de gauche"
+  },
+  "singleView": {
+    "message": "Vue d’une image"
+  },
+  "overviewLoading": {
+    "message": "Chargement d’autres images…"
+  },
+  "compareSection": {
+    "message": "Comparaison d’images"
+  },
+  "splitView": {
+    "message": "Comparer les images"
+  },
+  "dividerMin": {
+    "message": "Largeur minimale du volet"
+  },
+  "overviewCache": {
+    "message": "Préchargement des miniatures"
+  },
+  "overviewCacheBefore": {
+    "message": "Miniatures précédentes"
+  },
+  "overviewCacheAfter": {
+    "message": "Miniatures suivantes"
+  },
+  "overviewCacheAuto": {
+    "message": "Automatique"
+  },
+  "overviewCacheCustom": {
+    "message": "Personnalisé"
+  },
+  "rightPane": {
+    "message": "Image de droite"
+  },
+  "compareStep": {
+    "message": "Avancement"
+  },
+  "exitOverview": {
+    "message": "Retour à la visionneuse"
+  },
+  "unlockPane": {
+    "message": "Déverrouiller le panneau"
+  },
+  "overviewView": {
+    "message": "Vue d’ensemble des images"
+  },
+  "lockPane": {
+    "message": "Verrouiller le panneau"
+  },
+  "overviewSection": {
+    "message": "Vue d’ensemble"
+  },
+  "compareStepPair": {
+    "message": "Deux images"
+  },
+  "resetDivider": {
+    "message": "Réinitialiser le séparateur"
+  },
+  "overviewDirection": {
+    "message": "Sens de lecture"
+  },
+  "overviewVertical": {
+    "message": "Défilement vertical"
+  },
+  "overviewHorizontal": {
+    "message": "Défilement horizontal"
+  },
+  "overviewClean": {
+    "message": "Masquer les bordures et légendes"
+  },
+  "overviewAlignment": {
+    "message": "Alignement"
+  },
+  "alignmentAuto": {
+    "message": "Automatique"
+  },
+  "alignmentVertical": {
+    "message": "Selon la largeur des colonnes"
+  },
+  "alignmentHorizontal": {
+    "message": "Selon la hauteur des lignes"
+  },
+  "overviewGap": {
+    "message": "Espacement des images"
+  },
+  "overviewPaused": {
+    "message": "Aucune nouvelle image pour le moment. Faites défiler pour réessayer."
+  },
+  "overviewScanFailed": {
+    "message": "Échec de la recherche. Faites défiler pour réessayer."
+  },
+  "overviewWaitingTrigger": {
+    "message": "En attente des images de la page…"
+  },
+  "overviewThumbFailed": {
+    "message": "Certaines vignettes n’ont pas été chargées. Faites défiler ou glissez pour réessayer."
+  },
+  "overviewDiscovering": {
+    "message": "Recherche d’autres images…"
+  },
+  "overviewSourceFailed": {
+    "message": "Les images de la page n’ont pas été chargées. Faites défiler ou glissez pour réessayer."
+  },
+  "prefGeneral": {
+    "message": "Général"
+  },
+  "prefImage": {
+    "message": "Images"
+  },
+  "prefCompare": {
+    "message": "Comparer"
+  },
+  "prefOverview": {
+    "message": "Galerie"
   }
 }

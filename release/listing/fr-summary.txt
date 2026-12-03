@@ -1,1 +1,1 @@
-Visionnez les images du Web avec navigation, zoom, déplacement libre et miniatures.
+Affichez les images du Web, comparez-les côte à côte et parcourez une galerie défilante.

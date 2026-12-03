@@ -1,1 +1,1 @@
-Webbilder mit Galerienavigation, Zoom, freiem Verschieben und Vorschaubildern ansehen.
+Webbilder ansehen, nebeneinander vergleichen und als scrollbare Miniaturgalerie durchstöbern.

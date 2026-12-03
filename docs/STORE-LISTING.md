@@ -1,6 +1,6 @@
 # Chrome Web Store copy draft
 
-This is release copy for the Chrome Web Store. The detailed descriptions are prepared in `release/listing/` for all 11 package locales. The package provides each locale's title and short summary; the dashboard uses these when that language is selected.
+The English listing is the default. The full copy and localized summaries for 11 languages are in `release/listing/`.
 
 ## English title
 
@@ -8,34 +8,21 @@ Imageseec
 
 ## English short description
 
-View webpage images with gallery navigation, zoom, free panning and thumbnail previews.
+View webpage images, compare them side by side, and browse a scrollable thumbnail gallery.
 
 ## English full description
 
-See the image. Stay in your browser.
+Open a webpage image with a right-click or Ctrl + click. Imageseec fills the browser tab with a photo viewer inspired by the familiar controls of Photoshop and ACDSee.
 
-Built for people who enjoy the viewing habits of Photoshop and ACDSee: hold to magnify, pan directly, adjust zoom precisely and move quickly through images. Imageseec brings that desktop-inspired approach to webpage images, with its own browser controls.
+Compare two images side by side. Drag the divider, zoom and pan both images together, or lock one image while you browse the others.
 
-Imageseec opens webpage images in a focused, page-filling viewer. Right-click a picture or use Ctrl + left-click to get started.
+Press G to open a masonry gallery. Browse thumbnails vertically or horizontally, adjust their size, and click an image to view it. On supported galleries, Imageseec discovers additional images as the page loads them.
 
-Choose from 11 interface languages, or let Imageseec follow your browser language.
+Use Alt + wheel to zoom, Shift + wheel for 1% steps, or hold the left mouse button to magnify temporarily. Press Esc to return to the source page near the image you were viewing.
 
-- Browse nearby images with your wheel, arrow keys or edge buttons.
-- Zoom with Alt + wheel and make one-percentage-point adjustments with Shift + wheel.
-- Hold the left mouse button to magnify temporarily, then release to return.
-- Alt-drag to pan freely, including beyond image edges.
-- Hover the percentage for a compact vertical zoom ruler, or click it to cycle through current zoom, fit page and 100%.
-- Lock a zoom percentage while switching pictures.
-- Move to the bottom edge for nearby thumbnail previews.
-- Adjust preloading and preview counts independently. Settings save immediately.
+Imageseec offers 11 interface languages. Preferences stay in your browser, and images load from their existing hosts. No Imageseec account or analytics. Compatibility varies by website.
 
-The initial image keeps its aspect ratio, fits the available page area and is never enlarged beyond its original size. An optional fullscreen button hides browser chrome when you choose.
-
-No account is required by Imageseec. It has no analytics or developer-operated backend. Settings stay in local browser storage. Images and preloads are requested from their existing website image hosts.
-
-Gallery discovery depends on images already loaded by the webpage. Compatibility varies by site; canvas images, CSS backgrounds and galleries spanning multiple pages may not work. Chrome restricts extensions on internal browser pages and the Chrome Web Store.
-
-Imageseec is independent and is not affiliated with or endorsed by the makers of Photoshop or ACDSee. It is not a plugin for those applications. Product names belong to their respective owners.
+Imageseec is an independent browser extension. Its publisher has no affiliation with the makers of Photoshop or ACDSee. Both names are trademarks of their respective owners.
 
 ## 简体中文商店文案
 
@@ -45,29 +32,21 @@ Imageseec
 
 ### 简短说明
 
-查看网页图片，支持相邻切图、缩放、自由拖拽和缩略图预览。
+查看网页图片，双图并排对照，滚动浏览瀑布流缩略图。
 
 ### 详细介绍
 
-### 商店标题
+对网页图片点右键，或按 Ctrl＋左键，即可打开覆盖标签页内容区的看图界面。操作灵感来自 Photoshop 和 ACDSee 的桌面看图习惯。
 
-Imageseec
+并排比较两张图片。拖动中线调整两侧宽度，同步缩放和拖动，也可以锁定一张、切换另一张。
 
-### 简短说明
+按 G 打开瀑布流阅览。支持上下或左右浏览、调整缩略图大小，点选即可查看。对于可识别的图库，网页加载新图片后，Imageseec 会按需加入阅览。
 
-查看网页图片，支持相邻切图、缩放、自由拖拽和缩略图预览。
+Alt＋滚轮缩放，Shift＋滚轮以 1% 为单位微调，按住左键可临时放大。按 Esc 返回原网页，定位到刚才浏览的图片附近。
 
-### 详细介绍
+界面支持 11 种语言。设置留在浏览器内，图片从原有来源加载。使用 Imageseec 无需账号，扩展不含使用分析。图库兼容性因网站而异。
 
-为熟悉 Photoshop、ACDSee 看图操作习惯的用户设计：临时放大、直接拖拽、精细缩放、快速切图，把桌面看图的操作思路带进浏览器。Imageseec 有自己的快捷键设计，不代表完全复刻这两款软件。
-
-Imageseec 将网页图片放进简洁的浏览器看图界面。右键打开，或 Ctrl＋左键直达；使用滚轮和方向键切图，Alt＋滚轮缩放，Shift＋滚轮微调。
-
-按住左键临时放大，松开恢复；Alt＋左键自由拖拽。悬停倍率按钮展开竖向刻度尺，锁定倍率后可连续浏览不同尺寸的图片。移到下边缘显示相邻缩略图，预缓存和预览数量可以独立设置。
-
-默认保持比例并适合页面，小图不会在初次打开时被放大。Imageseec 不要求账号，不含统计服务；设置保存在本机，图片请求发往原网站图片服务器。相邻图识别依赖网页已经加载的内容，兼容情况因网站而异。
-
-Imageseec 为独立项目，与 Photoshop、ACDSee 的厂商没有隶属、合作或认可关系，也不是安装到这两款软件中的插件。相关产品名称属于各自权利人。
+Imageseec 为独立浏览器扩展。Photoshop 和 ACDSee 是其各自权利人的商标。
 
 ## Single purpose
 
@@ -87,11 +66,6 @@ Remote executable code: **No**. All extension code is packaged. Website image re
 
 Data disclosures must be completed against the final audited package, consistently with `PRIVACY.md`. Do not automatically equate local webpage processing with an absence of all data access. Explain local image-URL processing and the requests to original image hosts accurately.
 
-## Screenshot storyboard
+## Screenshots
 
-1. Full viewer on generated or author-owned imagery: page-filling view and original dimensions.
-2. Expanded vertical zoom ruler and zoom lock, with a high-zoom image.
-3. Bottom thumbnail strip and navigation on a synthetic album.
-4. Settings panel with immediate-save controls.
-
-Use only synthetic or properly licensed assets. Do not use private galleries, account menus, signed image URLs, personal browser tabs or unredacted profile details. Supply fresh screenshots from the final localized build.
+The desktop screenshots show the image viewer, settings tabs, side-by-side comparison, and masonry overview. All four were captured from the 2.0 viewer using synthetic artwork.

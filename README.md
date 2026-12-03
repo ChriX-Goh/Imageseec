@@ -1,6 +1,8 @@
 # Imageseec
 
-A Chrome Manifest V3 image viewer with page-filling viewing, adjacent-image navigation, temporary magnification, free panning and a compact zoom ruler.
+See the [build record](docs/BUILDS.md) and [verification status](docs/STATUS.zh-CN.md).
+
+A Chrome Manifest V3 image viewer with single-image browsing, side-by-side comparison, an adaptive masonry overview, temporary magnification, free panning and a compact zoom ruler.
 
 Designed around the desktop viewing habits familiar to Photoshop and ACDSee users: temporary magnification, precise zoom, direct panning and quick image browsing, brought to the browser. Imageseec uses its own controls and does not reproduce every shortcut from either application.
 
@@ -27,21 +29,34 @@ No build step, desktop helper or background server is required. Keep the unpacke
 | Zoom presets | Click the percentage: current zoom, fit page, 100%, current zoom |
 | Zoom ruler | Hover the percentage; click a tick, drag, or scroll |
 | Keep zoom across images | Toggle the zoom lock |
+| Compare two images | Split-view icon; the clicked image is on the left and the next image is on the right |
+| Move through comparisons | Choose one-image or two-image steps in settings; the default advances two images |
+| Hold one comparison pane | Hover a pane and select its lock icon; only the other pane then changes |
+| Resize comparison panes | Drag the divider; double-click it to reset to equal widths |
+| Browse the image group | G opens an overview with equal-width columns and aspect-ratio-aware thumbnails by default |
+| Horizontal overview | Select Horizontal browsing for equal-height rows and sideways scrolling by default |
+| Alignment and spacing | Choose automatic, vertical or horizontal alignment; set gaps from 0–48 px (default 12 px) |
+| Overview thumbnail cache | Automatic silently preloads one visual band before and two after; moving toward the beginning expands the before buffer to two bands. Each side can use an independent custom count |
+| Choose image mode | 1 selects single-image view; 2 selects comparison; in overview, use the focused or central thumbnail |
+| Return from an overview selection | Press G or click the overview button |
+| Leave the viewer | Esc or the close button returns immediately to the current source image or overview center with a brief shrink-and-outline cue. Double-clicking in single or split view also exits when enabled |
+| Clean overview | Hide thumbnail borders and captions in settings |
+| Change thumbnail size | Use the overview ruler or Alt + wheel (Shift + wheel for 1% steps); click the percentage to reset to 100% |
 | Thumbnail strip | Move to the bottom edge; move away to hide |
 | Fit without enlarging | 0 |
 | First / last image | Home / End |
 | Browser fullscreen | F or fullscreen button |
-| Close | Esc, close button, or optional double-click |
+| Close | Esc or the close button exits every mode and returns to the current image on the page |
 
 The initial view preserves aspect ratio, fits the webpage viewport and never enlarges beyond the original image size. Manual fit-page mode can enlarge small images. The default view leaves the browser tabs and address bar visible; browser fullscreen is requested only through F or the fullscreen button.
 
-Settings save immediately. Defaults: 15% zoom steps, 200% temporary magnification, two full-resolution images cached on each side, and three preview thumbnails on each side. Cache and preview counts are independent. Temporary magnification restores the previous position; Alt-drag preserves it. Both allow panning beyond image edges.
+Settings save immediately. Defaults include 15% zoom steps, 200% temporary magnification, two full-resolution images cached on each side, three preview thumbnails on each side, a 33% minimum pane width and two-image comparison steps. Custom overview cache counts are independent on each side and separate from full-resolution image caching. Temporary magnification restores the previous position; Alt-drag preserves it. Both allow panning beyond image edges.
 
 ## Gallery compatibility
 
-Imageseec discovers images already present in the page using common gallery, list, grid and repeated-card structures. It reads image links, responsive `srcset` / `picture`, lazy-loading attributes and explicitly supplied full-image addresses. DOM order is used unless a complete, unambiguous standard ARIA sequence is available. This is heuristic compatibility, not a guarantee for every webpage or future layout change.
+Imageseec discovers images using common gallery, list, grid and repeated-card structures. It reads `img`, responsive `srcset` / `picture`, common lazy source attributes, explicitly supplied full-image addresses and CSS backgrounds within the same detected group. It watches relevant DOM changes and can scroll the source group behind the viewer when the overview needs more thumbnails; the page and nested scroll positions are restored after each scan. DOM order is used unless a complete, unambiguous standard ARIA sequence is available. Discovery remains heuristic and does not guarantee compatibility with every webpage or future layout change.
 
-Infinite-scroll content must first be loaded by the website. CSS backgrounds, canvas images, closed shadow roots and cross-page galleries are not fully supported. Some restricted pages cannot host a viewer; a single-image tab is used as a fallback when possible. Expired or protected image URLs may fail.
+Canvas images, closed shadow roots and cross-page galleries are not supported by the generic DOM reader. A virtualized gallery may discard old items while scrolling, and protected image URLs may fail. Some restricted pages cannot host a viewer; a single-image tab is used as a fallback when possible.
 
 ## Permissions and privacy
 

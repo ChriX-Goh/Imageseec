@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "Автоматически скрывать панель инструментов"
+  },
+  "overviewSize": {
+    "message": "Размер миниатюр"
+  },
+  "overviewSizeReset": {
+    "message": "Вернуть размер миниатюр к 100 %"
+  },
+  "overviewSizeTo": {
+    "message": "Установить размер миниатюр $arg1$ %",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "Ранее"
+  },
+  "overviewLater": {
+    "message": "Далее"
+  },
+  "overviewStart": {
+    "message": "Начало галереи"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "Просмотр изображений с навигацией, масштабированием, свободным перемещением и миниатюрами."
+    "message": "Просматривайте изображения на сайтах, сравнивайте их рядом и прокручивайте галерею миниатюр."
   },
   "settingsTitle": {
     "message": "Настройки Imageseec"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "Автоматически (язык браузера)"
+  },
+  "compareStepSingle": {
+    "message": "По одному"
+  },
+  "overviewEnd": {
+    "message": "Конец галереи"
+  },
+  "overviewTitle": {
+    "message": "Обзор изображений"
+  },
+  "leftPane": {
+    "message": "Левое изображение"
+  },
+  "singleView": {
+    "message": "Одно изображение"
+  },
+  "overviewLoading": {
+    "message": "Загрузка следующих изображений…"
+  },
+  "compareSection": {
+    "message": "Сравнение изображений"
+  },
+  "splitView": {
+    "message": "Сравнить изображения"
+  },
+  "dividerMin": {
+    "message": "Минимальная ширина панели"
+  },
+  "overviewCache": {
+    "message": "Предзагрузка миниатюр"
+  },
+  "overviewCacheBefore": {
+    "message": "Предыдущие миниатюры"
+  },
+  "overviewCacheAfter": {
+    "message": "Следующие миниатюры"
+  },
+  "overviewCacheAuto": {
+    "message": "Автоматически"
+  },
+  "overviewCacheCustom": {
+    "message": "Настраиваемое"
+  },
+  "rightPane": {
+    "message": "Правое изображение"
+  },
+  "compareStep": {
+    "message": "Шаг перехода"
+  },
+  "exitOverview": {
+    "message": "Вернуться к просмотру"
+  },
+  "unlockPane": {
+    "message": "Открепить панель"
+  },
+  "overviewView": {
+    "message": "Обзор изображений"
+  },
+  "lockPane": {
+    "message": "Закрепить панель"
+  },
+  "overviewSection": {
+    "message": "Общий обзор"
+  },
+  "compareStepPair": {
+    "message": "По два"
+  },
+  "resetDivider": {
+    "message": "Сбросить разделитель"
+  },
+  "overviewDirection": {
+    "message": "Направление просмотра"
+  },
+  "overviewVertical": {
+    "message": "Вертикальный просмотр"
+  },
+  "overviewHorizontal": {
+    "message": "Горизонтальный просмотр"
+  },
+  "overviewClean": {
+    "message": "Скрыть рамки и подписи"
+  },
+  "overviewAlignment": {
+    "message": "Выравнивание"
+  },
+  "alignmentAuto": {
+    "message": "Автоматически"
+  },
+  "alignmentVertical": {
+    "message": "По ширине столбца"
+  },
+  "alignmentHorizontal": {
+    "message": "По высоте строки"
+  },
+  "overviewGap": {
+    "message": "Интервал между изображениями"
+  },
+  "overviewPaused": {
+    "message": "Новых изображений пока нет. Прокрутите, чтобы повторить."
+  },
+  "overviewScanFailed": {
+    "message": "Не удалось продолжить поиск. Прокрутите, чтобы повторить."
+  },
+  "overviewWaitingTrigger": {
+    "message": "Ожидание загрузки изображений страницы…"
+  },
+  "overviewThumbFailed": {
+    "message": "Не удалось загрузить некоторые миниатюры. Прокрутите или перетащите для повтора."
+  },
+  "overviewDiscovering": {
+    "message": "Поиск других изображений…"
+  },
+  "overviewSourceFailed": {
+    "message": "Не удалось загрузить изображения страницы. Прокрутите или перетащите для повтора."
+  },
+  "prefGeneral": {
+    "message": "Общие"
+  },
+  "prefImage": {
+    "message": "Просмотр"
+  },
+  "prefCompare": {
+    "message": "Сравнение"
+  },
+  "prefOverview": {
+    "message": "Обзор"
   }
 }

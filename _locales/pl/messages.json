@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "Automatycznie ukrywaj pasek narzędzi"
+  },
+  "overviewSize": {
+    "message": "Rozmiar miniatur"
+  },
+  "overviewSizeReset": {
+    "message": "Przywróć rozmiar miniatur do 100%"
+  },
+  "overviewSizeTo": {
+    "message": "Ustaw rozmiar miniatur na $arg1$%",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "Wcześniej"
+  },
+  "overviewLater": {
+    "message": "Później"
+  },
+  "overviewStart": {
+    "message": "Początek galerii"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "Przeglądaj obrazy w internecie z nawigacją, powiększaniem, przesuwaniem i miniaturami."
+    "message": "Oglądaj obrazy ze stron, porównuj je obok siebie i przewijaj galerię miniatur."
   },
   "settingsTitle": {
     "message": "Ustawienia Imageseec"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "Automatycznie (język przeglądarki)"
+  },
+  "compareStepSingle": {
+    "message": "Jeden obraz"
+  },
+  "overviewEnd": {
+    "message": "Koniec galerii"
+  },
+  "overviewTitle": {
+    "message": "Przegląd obrazów"
+  },
+  "leftPane": {
+    "message": "Lewy obraz"
+  },
+  "singleView": {
+    "message": "Widok jednego obrazu"
+  },
+  "overviewLoading": {
+    "message": "Wczytywanie kolejnych obrazów…"
+  },
+  "compareSection": {
+    "message": "Porównywanie obrazów"
+  },
+  "splitView": {
+    "message": "Porównaj obrazy"
+  },
+  "dividerMin": {
+    "message": "Minimalna szerokość panelu"
+  },
+  "overviewCache": {
+    "message": "Wstępne wczytywanie miniatur"
+  },
+  "overviewCacheBefore": {
+    "message": "Poprzednie miniatury"
+  },
+  "overviewCacheAfter": {
+    "message": "Następne miniatury"
+  },
+  "overviewCacheAuto": {
+    "message": "Automatycznie"
+  },
+  "overviewCacheCustom": {
+    "message": "Własna wartość"
+  },
+  "rightPane": {
+    "message": "Prawy obraz"
+  },
+  "compareStep": {
+    "message": "Przesunięcie"
+  },
+  "exitOverview": {
+    "message": "Wróć do przeglądarki"
+  },
+  "unlockPane": {
+    "message": "Odblokuj panel"
+  },
+  "overviewView": {
+    "message": "Pełny przegląd obrazów"
+  },
+  "lockPane": {
+    "message": "Zablokuj panel"
+  },
+  "overviewSection": {
+    "message": "Pełny przegląd"
+  },
+  "compareStepPair": {
+    "message": "Dwa obrazy"
+  },
+  "resetDivider": {
+    "message": "Zresetuj podział"
+  },
+  "overviewDirection": {
+    "message": "Kierunek przeglądania"
+  },
+  "overviewVertical": {
+    "message": "Przeglądanie pionowe"
+  },
+  "overviewHorizontal": {
+    "message": "Przeglądanie poziome"
+  },
+  "overviewClean": {
+    "message": "Ukryj obramowania i podpisy"
+  },
+  "overviewAlignment": {
+    "message": "Wyrównanie"
+  },
+  "alignmentAuto": {
+    "message": "Automatycznie"
+  },
+  "alignmentVertical": {
+    "message": "Według szerokości kolumny"
+  },
+  "alignmentHorizontal": {
+    "message": "Według wysokości wiersza"
+  },
+  "overviewGap": {
+    "message": "Odstęp między obrazami"
+  },
+  "overviewPaused": {
+    "message": "Na razie brak nowych obrazów. Przewiń, aby ponowić."
+  },
+  "overviewScanFailed": {
+    "message": "Nie udało się wyszukać. Przewiń, aby ponowić."
+  },
+  "overviewWaitingTrigger": {
+    "message": "Oczekiwanie na obrazy strony…"
+  },
+  "overviewThumbFailed": {
+    "message": "Nie udało się wczytać niektórych miniatur. Przewiń lub przeciągnij, aby ponowić."
+  },
+  "overviewDiscovering": {
+    "message": "Wyszukiwanie kolejnych obrazów…"
+  },
+  "overviewSourceFailed": {
+    "message": "Nie udało się wczytać obrazów strony. Przewiń lub przeciągnij, aby ponowić."
+  },
+  "prefGeneral": {
+    "message": "Ogólne"
+  },
+  "prefImage": {
+    "message": "Obrazy"
+  },
+  "prefCompare": {
+    "message": "Porównaj"
+  },
+  "prefOverview": {
+    "message": "Przegląd"
   }
 }

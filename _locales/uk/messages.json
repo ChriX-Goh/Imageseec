@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "Автоматично приховувати панель інструментів"
+  },
+  "overviewSize": {
+    "message": "Розмір мініатюр"
+  },
+  "overviewSizeReset": {
+    "message": "Повернути розмір мініатюр до 100 %"
+  },
+  "overviewSizeTo": {
+    "message": "Установити розмір мініатюр $arg1$ %",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "Раніше"
+  },
+  "overviewLater": {
+    "message": "Далі"
+  },
+  "overviewStart": {
+    "message": "Початок галереї"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "Перегляд зображень із навігацією, масштабуванням, вільним переміщенням і мініатюрами."
+    "message": "Переглядайте зображення з вебсторінок, порівнюйте їх поруч і гортайте галерею мініатюр."
   },
   "settingsTitle": {
     "message": "Налаштування Imageseec"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "Автоматично (мова браузера)"
+  },
+  "compareStepSingle": {
+    "message": "По одному"
+  },
+  "overviewEnd": {
+    "message": "Кінець галереї"
+  },
+  "overviewTitle": {
+    "message": "Огляд зображень"
+  },
+  "leftPane": {
+    "message": "Ліве зображення"
+  },
+  "singleView": {
+    "message": "Одне зображення"
+  },
+  "overviewLoading": {
+    "message": "Завантаження наступних зображень…"
+  },
+  "compareSection": {
+    "message": "Порівняння зображень"
+  },
+  "splitView": {
+    "message": "Порівняти зображення"
+  },
+  "dividerMin": {
+    "message": "Мінімальна ширина панелі"
+  },
+  "overviewCache": {
+    "message": "Попереднє завантаження мініатюр"
+  },
+  "overviewCacheBefore": {
+    "message": "Попередні мініатюри"
+  },
+  "overviewCacheAfter": {
+    "message": "Наступні мініатюри"
+  },
+  "overviewCacheAuto": {
+    "message": "Автоматично"
+  },
+  "overviewCacheCustom": {
+    "message": "Власне значення"
+  },
+  "rightPane": {
+    "message": "Праве зображення"
+  },
+  "compareStep": {
+    "message": "Крок переходу"
+  },
+  "exitOverview": {
+    "message": "Повернутися до перегляду"
+  },
+  "unlockPane": {
+    "message": "Відкріпити панель"
+  },
+  "overviewView": {
+    "message": "Огляд зображень"
+  },
+  "lockPane": {
+    "message": "Закріпити панель"
+  },
+  "overviewSection": {
+    "message": "Загальний огляд"
+  },
+  "compareStepPair": {
+    "message": "По два"
+  },
+  "resetDivider": {
+    "message": "Скинути роздільник"
+  },
+  "overviewDirection": {
+    "message": "Напрямок перегляду"
+  },
+  "overviewVertical": {
+    "message": "Вертикальний перегляд"
+  },
+  "overviewHorizontal": {
+    "message": "Горизонтальний перегляд"
+  },
+  "overviewClean": {
+    "message": "Приховати рамки та підписи"
+  },
+  "overviewAlignment": {
+    "message": "Вирівнювання"
+  },
+  "alignmentAuto": {
+    "message": "Автоматично"
+  },
+  "alignmentVertical": {
+    "message": "За шириною стовпця"
+  },
+  "alignmentHorizontal": {
+    "message": "За висотою рядка"
+  },
+  "overviewGap": {
+    "message": "Проміжок між зображеннями"
+  },
+  "overviewPaused": {
+    "message": "Нових зображень поки немає. Прокрутіть, щоб повторити."
+  },
+  "overviewScanFailed": {
+    "message": "Не вдалося продовжити пошук. Прокрутіть, щоб повторити."
+  },
+  "overviewWaitingTrigger": {
+    "message": "Очікування завантаження зображень сторінки…"
+  },
+  "overviewThumbFailed": {
+    "message": "Не вдалося завантажити деякі мініатюри. Прокрутіть або перетягніть для повтору."
+  },
+  "overviewDiscovering": {
+    "message": "Пошук інших зображень…"
+  },
+  "overviewSourceFailed": {
+    "message": "Не вдалося завантажити зображення сторінки. Прокрутіть або перетягніть для повтору."
+  },
+  "prefGeneral": {
+    "message": "Загальне"
+  },
+  "prefImage": {
+    "message": "Перегляд"
+  },
+  "prefCompare": {
+    "message": "Порівняння"
+  },
+  "prefOverview": {
+    "message": "Огляд"
   }
 }

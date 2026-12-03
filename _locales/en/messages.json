@@ -1,9 +1,35 @@
 {
+  "toolbarAutoHide": {
+    "message": "Auto-hide toolbar"
+  },
+  "overviewSize": {
+    "message": "Thumbnail size"
+  },
+  "overviewSizeReset": {
+    "message": "Reset thumbnail size to 100%"
+  },
+  "overviewSizeTo": {
+    "message": "Set thumbnail size to $arg1$%",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "overviewEarlier": {
+    "message": "Earlier"
+  },
+  "overviewLater": {
+    "message": "Later"
+  },
+  "overviewStart": {
+    "message": "Start of gallery"
+  },
   "extName": {
     "message": "Imageseec"
   },
   "extDescription": {
-    "message": "View webpage images with gallery navigation, zoom, free panning and thumbnail previews."
+    "message": "View webpage images, compare them side by side, and browse a scrollable thumbnail gallery."
   },
   "settingsTitle": {
     "message": "Imageseec settings"
@@ -156,5 +182,131 @@
   },
   "languageAuto": {
     "message": "Auto (browser)"
+  },
+  "compareStepSingle": {
+    "message": "One image"
+  },
+  "overviewEnd": {
+    "message": "End of gallery"
+  },
+  "overviewTitle": {
+    "message": "Image overview"
+  },
+  "leftPane": {
+    "message": "Left image"
+  },
+  "singleView": {
+    "message": "Single-image view"
+  },
+  "overviewLoading": {
+    "message": "Loading more images…"
+  },
+  "compareSection": {
+    "message": "Image comparison"
+  },
+  "splitView": {
+    "message": "Compare images"
+  },
+  "dividerMin": {
+    "message": "Minimum panel width"
+  },
+  "overviewCache": {
+    "message": "Thumbnail preloading"
+  },
+  "overviewCacheBefore": {
+    "message": "Previous thumbnails"
+  },
+  "overviewCacheAfter": {
+    "message": "Next thumbnails"
+  },
+  "overviewCacheAuto": {
+    "message": "Auto"
+  },
+  "overviewCacheCustom": {
+    "message": "Custom"
+  },
+  "rightPane": {
+    "message": "Right image"
+  },
+  "compareStep": {
+    "message": "Advance"
+  },
+  "exitOverview": {
+    "message": "Back to viewer"
+  },
+  "unlockPane": {
+    "message": "Unlock panel"
+  },
+  "overviewView": {
+    "message": "Full image overview"
+  },
+  "lockPane": {
+    "message": "Lock panel"
+  },
+  "overviewSection": {
+    "message": "Full overview"
+  },
+  "compareStepPair": {
+    "message": "Two images"
+  },
+  "resetDivider": {
+    "message": "Reset divider"
+  },
+  "overviewDirection": {
+    "message": "Reading direction"
+  },
+  "overviewVertical": {
+    "message": "Vertical browsing"
+  },
+  "overviewHorizontal": {
+    "message": "Horizontal browsing"
+  },
+  "overviewClean": {
+    "message": "Hide borders and captions"
+  },
+  "overviewAlignment": {
+    "message": "Alignment"
+  },
+  "alignmentAuto": {
+    "message": "Automatic"
+  },
+  "alignmentVertical": {
+    "message": "By column width"
+  },
+  "alignmentHorizontal": {
+    "message": "By row height"
+  },
+  "overviewGap": {
+    "message": "Image gap"
+  },
+  "overviewPaused": {
+    "message": "No new images yet. Scroll to retry."
+  },
+  "overviewScanFailed": {
+    "message": "Unable to scan. Scroll to retry."
+  },
+  "overviewWaitingTrigger": {
+    "message": "Waiting for page images…"
+  },
+  "overviewThumbFailed": {
+    "message": "Some thumbnails failed to load. Scroll or drag to retry."
+  },
+  "overviewDiscovering": {
+    "message": "Finding more images…"
+  },
+  "overviewSourceFailed": {
+    "message": "Page images failed to load. Scroll or drag to retry."
+  },
+  "prefGeneral": {
+    "message": "General"
+  },
+  "prefImage": {
+    "message": "View"
+  },
+  "prefCompare": {
+    "message": "Compare"
+  },
+  "prefOverview": {
+    "message": "Overview"
   }
 }
