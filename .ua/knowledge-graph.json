@@ -1415,14 +1415,14 @@
       "type": "file",
       "name": "prepare.cjs",
       "filePath": "release/prepare.cjs",
-      "summary": "依据统一的高分辨率品牌标识生成商店图标与宣传素材；实际生成留待发布阶段。",
+      "summary": "Generates localized listing text and the privacy mirror, syncs the store icon, and validates authored promotional assets without overwriting them.",
       "tags": [
         "release-preparation",
         "localization",
         "privacy-document"
       ],
       "complexity": "simple",
-      "sourceHash": "afcd8a229edf4db5b18e76223b596b8869c596f354816acb52ad7b670daa2d00",
+      "sourceHash": "05c354e71d80229a8abffe8f31abc5eb27ba139b4622c359db47ebf0bdac7b87",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1430,14 +1430,14 @@
       "type": "document",
       "name": "README.md",
       "filePath": "release/README.md",
-      "summary": "说明商店素材、审核说明、隐私页、b4 本地测试包和兼容性验收证据的公开边界。",
+      "summary": "Documents localized listing files, current restrained 2.0.2 promotional assets, privacy mirror and the release privacy boundary.",
       "tags": [
         "documentation",
         "release-assets",
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "79cda90c5779e65e760cd3c02f6ab478bebeeeeb4a04b3f2faf6a03fc7bec1fc",
+      "sourceHash": "866d0353f1728fa2bc6e1b883a2230bd46a8c3ec0180fab61a4ce39a197087bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {

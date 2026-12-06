@@ -19,17 +19,22 @@ const content = policy.split(/\n\s*\n/).map(block => {
   return `<p>${escape(block).replace(/`([^`]+)`/g,'<code>$1</code>')}</p>`;
 }).join('\n');
 write(path.join(here,'web/privacy.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Imageseec Privacy Policy</title><meta name="description" content="How Imageseec handles local settings, webpage images and network requests."><style>body{margin:0;background:#f6f7fb;color:#242a38;font:16px/1.75 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:48px 24px 72px}h1{font-size:32px;line-height:1.25}h2{font-size:21px;margin-top:34px}p{margin:16px 0}code{font-size:.88em;background:#e7ebf4;padding:2px 4px;border-radius:4px}</style></head><body><main>${content}</main></body></html>\n`);
-const symbol = fs.readFileSync(path.join(here, 'artwork', 'imageseec-mark.png'));
-const svg = (width,height,body) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${body}</svg>`);
 (async () => {
   const assets = path.join(here, 'assets'); fs.mkdirSync(assets,{recursive:true});
-  // Use the same transparent mark as the extension in all release artwork.
+  // Keep the store icon in sync with the runtime extension icon.
   fs.copyFileSync(path.join(root, 'icons', '128.png'), path.join(assets, 'store-icon-128.png'));
-  for (const [w,h,name] of [[440,280,'promo-small-440x280.png'],[1400,560,'promo-marquee-1400x560.png']]) {
-    const size = Math.round(h*.52), x = Math.round((w-size)/2), y = Math.round((h-size)/2);
-    const body = `<defs><radialGradient id="glow"><stop stop-color="#284773"/><stop offset="1" stop-color="#111522"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#glow)"/><g fill="none" stroke="#9ebcfb" opacity=".17"><circle cx="${w/2}" cy="${h/2}" r="${h*.35}"/><circle cx="${w/2}" cy="${h/2}" r="${h*.44}"/></g>`;
-    const mark = await sharp(symbol).trim().resize(size, size, { fit: 'contain', background: '#0000' }).png().toBuffer();
-    await sharp(svg(w,h,body)).composite([{ input: mark, left: x, top: y }]).removeAlpha().png().toFile(path.join(assets,name));
+  // Promotional artwork is authored separately. Validate the selected versions
+  // here instead of regenerating the former dark-gradient placeholders.
+  for (const [name,width,height] of [
+    ['promo-small-v3-440x280.jpg',440,280],
+    ['promo-marquee-v3-1400x560.jpg',1400,560],
+  ]) {
+    const file = path.join(assets,name);
+    if (!fs.existsSync(file)) throw new Error(`Missing current promotional artwork: ${name}`);
+    const metadata = await sharp(file).metadata();
+    if (metadata.width !== width || metadata.height !== height || !['jpeg','jpg'].includes(metadata.format)) {
+      throw new Error(`Unexpected promotional artwork dimensions or format: ${name}`);
+    }
   }
-  console.log('Prepared listing text, standalone privacy page, store icon and promotional artwork.');
+  console.log('Prepared listing text, standalone privacy page and store icon; current promotional artwork is preserved.');
 })();

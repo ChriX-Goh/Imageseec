@@ -1,7 +1,7 @@
 # Imageseec store submission files
 
 - `listing/`: Localized titles, summaries and full descriptions for all 11 supported locales. Each description includes the product introduction, latest user-visible changes and quick-start instructions. See [the field map](../docs/STORE-LISTING.md).
-- `assets/`: store icon, optional promotional art and desktop product screenshots. Current 2.0.2 promotional artwork is `promo-small-v2-440x280.jpg` and `promo-marquee-v2-1400x560.jpg`; both show Imageseec's own image-viewing UI and contain no site branding. Screenshots must come from the final 2.0 build and use generated or author-owned imagery.
+- `assets/`: store icon, optional promotional art and desktop product screenshots. The current 2.0.2 artwork is `promo-small-v3-440x280.jpg` and `promo-marquee-v3-1400x560.jpg`. It uses a light, restrained palette and Imageseec's own desktop image-viewing UI, with no site branding. Screenshots must come from the final 2.0 build and use generated or author-owned imagery.
 - `reviewer-instructions.txt`: account-free feature review steps.
 - `web/privacy.html`: generated mirror of the canonical policy in the repository root, `PRIVACY.md`.
 - `../dist/Imageseec-v2.0.zip`: local release package generated from the runtime allowlist. See [the build record](../docs/BUILDS.md).
