@@ -1430,14 +1430,14 @@
       "type": "document",
       "name": "README.md",
       "filePath": "release/README.md",
-      "summary": "Documents localized listing files, current restrained 2.0.2 promotional assets, privacy mirror and the release privacy boundary.",
+      "summary": "Documents localized listing files, current restrained promotional illustrations, authentic product screenshots and the release privacy boundary.",
       "tags": [
         "documentation",
         "release-assets",
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "866d0353f1728fa2bc6e1b883a2230bd46a8c3ec0180fab61a4ce39a197087bf",
+      "sourceHash": "8bf6de8ab126741a244e0f23c1f7da74d815c46e5b4e89c4154f01042d014e58",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
