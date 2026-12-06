@@ -26,8 +26,8 @@ write(path.join(here,'web/privacy.html'), `<!doctype html><html lang="en"><head>
   // Promotional artwork is authored separately. Validate the selected versions
   // here instead of regenerating the former dark-gradient placeholders.
   for (const [name,width,height] of [
-    ['promo-small-v3-440x280.jpg',440,280],
-    ['promo-marquee-v3-1400x560.jpg',1400,560],
+    ['promo-small-v4-440x280.jpg',440,280],
+    ['promo-marquee-v4-1400x560.jpg',1400,560],
   ]) {
     const file = path.join(assets,name);
     if (!fs.existsSync(file)) throw new Error(`Missing current promotional artwork: ${name}`);

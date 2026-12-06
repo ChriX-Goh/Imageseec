@@ -1422,7 +1422,7 @@
         "privacy-document"
       ],
       "complexity": "simple",
-      "sourceHash": "05c354e71d80229a8abffe8f31abc5eb27ba139b4622c359db47ebf0bdac7b87",
+      "sourceHash": "3cde04caffb98fa3c2ce15d4099c61f0c9a62a3c827b5adb63167c2922b7df1a",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1430,14 +1430,14 @@
       "type": "document",
       "name": "README.md",
       "filePath": "release/README.md",
-      "summary": "Documents localized listing files, current restrained promotional illustrations, authentic product screenshots and the release privacy boundary.",
+      "summary": "Documents localized listing files, the v4 real-page promotional composites, genuine Imageseec viewer capture, and the release privacy boundary.",
       "tags": [
         "documentation",
         "release-assets",
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "8bf6de8ab126741a244e0f23c1f7da74d815c46e5b4e89c4154f01042d014e58",
+      "sourceHash": "79c85a870cd63b29c577827d45563063eb97ff60758e5d123b6f4ae83ca4ae40",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
