@@ -1,7 +1,7 @@
 Ein Bildbetrachter für Webseiten mit den von Photoshop und ACDSee vertrauten Bedienweisen.
 
 Neu in 2.0
-Synchroner Bildvergleich, scrollbare Miniaturgalerie und verbesserte Erkennung nachgeladener Bilder auf unterstützten Seiten.
+Synchroner Bildvergleich, scrollbare Miniaturgalerie und verbesserte Erkennung nachgeladener Bilder auf unterstützten Seiten. Tastenkürzel für wichtige Steuerelemente werden jetzt beim Darüberfahren angezeigt.
 
 Erste Schritte
 1. Klicke mit der rechten Maustaste auf ein Bild und öffne es mit Imageseec. Alternativ kannst du Strg + Klick verwenden.

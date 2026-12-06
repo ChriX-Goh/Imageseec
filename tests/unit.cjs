@@ -85,7 +85,7 @@ test('2.0 store listings exist for all UI locales and fit Chrome text limits', (
     assert.ok(Number(beta[1]) <= 65535, 'Chrome version components must fit their allowed range');
   } else {
     assert.equal(manifest.version_name, '2.0');
-    assert.equal(manifest.version, '2.0.1', 'stable must sort after every 2.0 beta');
+    assert.equal(manifest.version, '2.0.2', 'stable must sort after every 2.0 beta');
   }
   const copy = [];
   for (const locale of locales) {

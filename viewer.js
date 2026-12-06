@@ -23,6 +23,17 @@
     .counter, .resolution { color: #b6bac5; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .tools { margin-left: auto; display: flex; gap: 8px; pointer-events: auto; }
     .tools button { display: grid; place-items: center; width: 40px; height: 40px; backdrop-filter: blur(16px); }
+    .tools button[data-hotkey] { position: relative; }
+    .tools button[data-hotkey]::after, .tools .zoom-control[data-hotkey]::after, .edge[data-hotkey]::after { content: attr(data-hotkey); position: absolute; z-index: 30; max-width: calc(100vw - 24px); padding: 6px 9px; border: 1px solid #ffffff2b; border-radius: 8px; background: #20232bf5; color: #f4f5f7; box-shadow: 0 8px 24px #0008; font: 12px/1.25 system-ui, sans-serif; white-space: nowrap; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .12s ease, visibility .12s ease, transform .12s ease; }
+    .tools button[data-hotkey]::after { top: calc(100% + 8px); left: 50%; transform: translate(-50%, -3px); }
+    .tools button[data-hotkey]:is(:hover, :focus-visible)::after { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+    .tools button.close[data-hotkey]::after { left: auto; right: 0; transform: translateY(-3px); }
+    .tools button.close[data-hotkey]:is(:hover, :focus-visible)::after { transform: translateY(0); }
+    .tools .zoom-control[data-hotkey]::after { bottom: calc(100% + 8px); left: 50%; transform: translate(-50%, 3px); }
+    .tools .zoom-control[data-hotkey]:is(:hover, :focus-within)::after { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+    .edge[data-hotkey]::after { top: 14px; left: 12px; transform: translateY(-3px); }
+    .edge.next[data-hotkey]::after { left: auto; right: 12px; }
+    .edge[data-hotkey]:is(:hover, :focus-visible)::after { opacity: 1; visibility: visible; transform: translateY(0); }
     .tools button[aria-pressed=true]:not(.zoom-lock) { color: #b7c8f2; border-color: #b7c8f280; }
     .tools .fit { width: auto; min-width: 60px; padding: 0 12px; font-size: 12px; font-variant-numeric: tabular-nums; }
     .zoom-control { position: relative; width: 60px; height: 40px; }
@@ -373,19 +384,19 @@
         <div class="overview-status" data-side="-1" role="status" hidden></div><div class="overview-grid"></div><div class="overview-status" data-side="1" role="status" hidden></div></div></div></div>
       <div class="top-trigger" aria-hidden="true"></div>
       <header class="bar"><div class="brand"><img src="${chrome.runtime.getURL('icons/32.png')}" alt="" aria-hidden="true">Imageseec</div><div class="counter"></div><div class="resolution"></div><div class="tools">
-        <button class="compare-toggle" title="${h('splitView')}" aria-label="${h('splitView')}" aria-pressed="false">${icon('compare')}</button>
-        <button class="overview-toggle" title="${h('overviewView')}" aria-label="${h('overviewView')}">${icon('overview')}</button>
-        <div class="zoom-control"><div class="zoom-shell"><button class="fit" title="${h('zoomCycle')}" aria-label="${h('zoom')}">—</button><div class="zoom-popover"><div class="zoom-panel">
+        <button class="compare-toggle" data-hotkey="${h('splitView')} (2)" aria-keyshortcuts="2" aria-label="${h('splitView')}" aria-pressed="false">${icon('compare')}</button>
+        <button class="overview-toggle" data-hotkey="${h('overviewView')} (G)" aria-keyshortcuts="g" aria-label="${h('overviewView')}">${icon('overview')}</button>
+        <div class="zoom-control" data-hotkey="${h('zoomCycle')} (0 / + / −)"><div class="zoom-shell"><button class="fit" title="${h('zoomCycle')} (0 / + / −)" aria-keyshortcuts="0" aria-label="${h('zoom')}">—</button><div class="zoom-popover"><div class="zoom-panel">
           <input class="zoom-slider" type="range" min="0" max="4" step="0.01" aria-label="${h('zoomSlider')}" aria-orientation="vertical">
           <div class="zoom-ticks">${lens.controls.ticks.map((value, i) => `<button type="button" data-tick="${i}" style="top:${100-i*25}%" aria-label="${h('zoomTo', value)}">${value}</button>`).join('')}</div>
         </div></div></div></div>
         <button class="zoom-lock" title="${h('lockZoom')}" aria-label="${h('lockZoom')}" aria-pressed="false">${icon('unlock')}</button>
-        <button class="fullscreen" title="${h('enterFullscreen')} (F)" aria-label="${h('enterFullscreen')}" aria-pressed="false">${icon('full')}</button>
+        <button class="fullscreen" data-hotkey="${h('enterFullscreen')} (F)" aria-keyshortcuts="f" aria-label="${h('enterFullscreen')}" aria-pressed="false">${icon('full')}</button>
         <button class="preferences" title="${h('settingsTitle')}" aria-label="${h('settingsTitle')}">${icon('settings')}</button>
-        <button class="close" title="${h('closeViewer')} (Esc)" aria-label="${h('closeViewer')}">${icon('close')}</button>
+        <button class="close" data-hotkey="${h('closeViewer')} (Esc)" aria-keyshortcuts="Escape" aria-label="${h('closeViewer')}">${icon('close')}</button>
       </div></header>
-      <button class="edge prev" title="${h('previous')} (←)" aria-label="${h('previous')}"><span>${icon('prev')}</span><span class="edge-preview" aria-hidden="true"><img alt="" draggable="false"><small></small></span></button>
-      <button class="edge next" title="${h('next')} (→)" aria-label="${h('next')}"><span>${icon('next')}</span><span class="edge-preview" aria-hidden="true"><img alt="" draggable="false"><small></small></span></button>
+      <button class="edge prev" data-hotkey="${h('previous')} (←)" aria-keyshortcuts="ArrowLeft" aria-label="${h('previous')}"><span>${icon('prev')}</span><span class="edge-preview" aria-hidden="true"><img alt="" draggable="false"><small></small></span></button>
+      <button class="edge next" data-hotkey="${h('next')} (→)" aria-keyshortcuts="ArrowRight" aria-label="${h('next')}"><span>${icon('next')}</span><span class="edge-preview" aria-hidden="true"><img alt="" draggable="false"><small></small></span></button>
       <div class="message" role="status" hidden></div>
       <div class="trigger" aria-hidden="true"></div>
       <div class="strip" aria-label="${h('nearby')}"><div class="strip-label"><span>${h('nearby')}</span><span class="strip-count"></span></div><div class="thumbs" role="group" aria-label="${h('thumbnails')}"></div></div>
@@ -396,6 +407,18 @@
     const dialog = $('dialog');
     const viewer = $('.viewer');
     const stage = $('.stage');
+    function setShortcutHint(selector, label, display, keys) {
+      const button = $(selector);
+      button.setAttribute('aria-label', label);
+      if (display && keys) {
+        button.dataset.hotkey = `${label} (${display})`;
+        button.setAttribute('aria-keyshortcuts', keys);
+      } else {
+        delete button.dataset.hotkey;
+        button.removeAttribute('aria-keyshortcuts');
+      }
+      button.removeAttribute('title');
+    }
     const photo = $('.photo');
     const compare = $('.compare');
     const comparePanes = [$('.compare-pane.left'), $('.compare-pane.right')];
@@ -576,8 +599,7 @@
     }
     function updateCompareControls() {
       $('.compare-toggle').setAttribute('aria-pressed', String(compareEnabled));
-      $('.compare-toggle').setAttribute('aria-label', t(compareEnabled ? 'singleView' : 'splitView'));
-      $('.compare-toggle').title = t(compareEnabled ? 'singleView' : 'splitView');
+      setShortcutHint('.compare-toggle', t(compareEnabled ? 'singleView' : 'splitView'), compareEnabled ? '1' : '2', compareEnabled ? '1' : '2');
       $('.compare-toggle').innerHTML = icon('compare');
       compare.classList.toggle('active', compareEnabled && !overviewOpen);
       compare.setAttribute('aria-hidden', String(!compareEnabled || overviewOpen));
@@ -593,10 +615,18 @@
     }
     function updateOverviewButton() {
       const label = t(overviewOpen ? 'exitOverview' : 'overviewView');
-      $('.overview-toggle').setAttribute('aria-label', label); $('.overview-toggle').title = `${label} (G)`;
+      setShortcutHint('.overview-toggle', label, 'G', 'g');
       viewer.classList.toggle('in-overview', overviewOpen);
       $('.fit').setAttribute('aria-label', t(overviewOpen ? 'overviewSize' : 'zoom'));
-      $('.fit').title = t(overviewOpen ? 'overviewSizeReset' : 'zoomCycle');
+      if (overviewOpen) {
+        $('.fit').title = t('overviewSizeReset');
+        $('.fit').removeAttribute('aria-keyshortcuts');
+        delete $('.zoom-control').dataset.hotkey;
+      } else {
+        $('.fit').title = `${t('zoomCycle')} (0 / + / −)`;
+        $('.fit').setAttribute('aria-keyshortcuts', '0');
+        $('.zoom-control').dataset.hotkey = `${t('zoomCycle')} (0 / + / −)`;
+      }
       $('.zoom-slider').setAttribute('aria-label', t(overviewOpen ? 'overviewSize' : 'zoomSlider'));
       updateRuler();
     }
@@ -734,9 +764,8 @@
     function updateFullscreenLabel() {
       const full = shadow.fullscreenElement === viewer || document.fullscreenElement === host || document.fullscreenElement === viewer;
       const label = t(full ? 'exitFullscreen' : 'enterFullscreen');
-      $('.fullscreen').setAttribute('aria-label', label);
       $('.fullscreen').setAttribute('aria-pressed', String(full));
-      $('.fullscreen').title = `${label} (F)`;
+      setShortcutHint('.fullscreen', label, 'F', 'f');
     }
     function bindPreferences() {
       preferencesBinding.abort();
@@ -765,21 +794,15 @@
       dialog.setAttribute('aria-label', t('viewerTitle'));
       viewer.setAttribute('aria-label', t('viewerRegion'));
       $('.fit').setAttribute('aria-label', t('zoom'));
-      $('.fit').title = t('zoomCycle');
       $('.zoom-slider').setAttribute('aria-label', t('zoomSlider'));
       $('.preferences').setAttribute('aria-label', t('settingsTitle'));
       $('.preferences').title = t('settingsTitle');
-      $('.close').setAttribute('aria-label', t('closeViewer'));
-      $('.close').title = `${t('closeViewer')} (Esc)`;
-      $('.compare-toggle').setAttribute('aria-label', t(compareEnabled ? 'singleView' : 'splitView'));
-      $('.compare-toggle').title = t(compareEnabled ? 'singleView' : 'splitView');
-      $('.overview-toggle').setAttribute('aria-label', t(overviewOpen ? 'exitOverview' : 'overviewView'));
-      $('.overview-toggle').title = t(overviewOpen ? 'exitOverview' : 'overviewView');
+      setShortcutHint('.close', t('closeViewer'), 'Esc', 'Escape');
+      setShortcutHint('.compare-toggle', t(compareEnabled ? 'singleView' : 'splitView'), compareEnabled ? '1' : '2', compareEnabled ? '1' : '2');
+      setShortcutHint('.overview-toggle', t(overviewOpen ? 'exitOverview' : 'overviewView'), 'G', 'g');
       $('.overview').setAttribute('aria-label', t('overviewTitle'));
-      $('.prev').setAttribute('aria-label', t('previous'));
-      $('.prev').title = `${t('previous')} (←)`;
-      $('.next').setAttribute('aria-label', t('next'));
-      $('.next').title = `${t('next')} (→)`;
+      setShortcutHint('.prev', t('previous'), '←', 'ArrowLeft');
+      setShortcutHint('.next', t('next'), '→', 'ArrowRight');
       $('.strip').setAttribute('aria-label', t('nearby'));
       $('.thumbs').setAttribute('aria-label', t('thumbnails'));
       updateLock(); updateFullscreenLabel(); updateCompareControls(); updateRuler(); updateEdgePreviews();
@@ -2493,7 +2516,7 @@
     async function fullscreen() {
       try { await viewer.requestFullscreen({ navigationUI: 'hide' }); }
       catch {
-        $('.fullscreen').title = t('fullscreenDenied');
+        setShortcutHint('.fullscreen', t('fullscreenDenied'), 'F', 'f');
       }
     }
     on($('.fullscreen'), 'click', () => {

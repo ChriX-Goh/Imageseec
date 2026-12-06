@@ -1,7 +1,7 @@
 Une visionneuse d’images du Web inspirée des commandes de Photoshop et d’ACDSee.
 
 Nouveautés de la version 2.0
-Comparaison synchronisée, galerie de vignettes défilante et meilleure détection des images chargées au défilement sur les pages compatibles.
+Comparaison synchronisée, galerie de vignettes défilante et meilleure détection des images chargées au défilement sur les pages compatibles. Les raccourcis clavier des commandes principales s’affichent au survol.
 
 Pour commencer
 1. Ouvrez une image dans Imageseec depuis le menu du clic droit, ou utilisez Ctrl + clic.

@@ -1,6 +1,6 @@
 # Release workflow
 
-The 2.0 release uses display version **2.0** and Chrome numeric version `2.0.1`. See the [verification status](STATUS.zh-CN.md) and [build record](BUILDS.md).
+The 2.0 release uses display version **2.0** and Chrome numeric version `2.0.2`. See the [verification status](STATUS.zh-CN.md) and [build record](BUILDS.md).
 
 ## Publication boundary
 
@@ -12,7 +12,7 @@ The 2.0 release uses display version **2.0** and Chrome numeric version `2.0.1`.
 
 Use `version_name: "2.0 bN"` for display and `version: "2.0.0.N"` for Chrome's numeric comparison. Increase N for every changed test build delivered for acceptance; rebuilding identical source does not create another beta. b1 starts the recorded sequence; earlier unnumbered candidates have no inferred beta number. Record each delivery and its package digest in BUILDS.md. Do not overwrite an existing numbered delivery with changed source.
 
-Chrome treats missing components as zero. A stable build following `2.0.0.N` must use a larger numeric version (for example `2.0.1`), rather than reverting to `2.0`. Confirm the final displayed name with the actual release record. [Official version rules](https://developer.chrome.com/docs/extensions/reference/manifest/version).
+Chrome treats missing components as zero. A stable build following `2.0.0.N` must use a larger numeric version (for example `2.0.2`), rather than reverting to `2.0`. Confirm the final displayed name with the actual release record. [Official version rules](https://developer.chrome.com/docs/extensions/reference/manifest/version).
 
 ## Release gates
 

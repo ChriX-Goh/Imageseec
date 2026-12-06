@@ -1,7 +1,7 @@
 Przeglądarka obrazów ze stron internetowych, inspirowana obsługą programów Photoshop i ACDSee.
 
 Nowości w wersji 2.0
-Zsynchronizowane porównywanie, przewijana galeria miniatur i sprawniejsze wykrywanie obrazów ładowanych podczas przewijania obsługiwanych stron.
+Zsynchronizowane porównywanie, przewijana galeria miniatur i sprawniejsze wykrywanie obrazów ładowanych podczas przewijania obsługiwanych stron. Po najechaniu na główne elementy sterujące wyświetlają się skróty klawiszowe.
 
 Szybki start
 1. Otwórz obraz w Imageseec z menu kontekstowego lub kliknij go z wciśniętym Ctrl.

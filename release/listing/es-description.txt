@@ -1,7 +1,7 @@
 Un visor de imágenes web inspirado en los controles de Photoshop y ACDSee.
 
 Novedades de la versión 2.0
-Comparación sincronizada, galería de miniaturas desplazable y mejor detección de imágenes que se cargan al desplazarse por páginas compatibles.
+Comparación sincronizada, galería de miniaturas desplazable y mejor detección de imágenes que se cargan al desplazarse por páginas compatibles. Los atajos de teclado de los controles principales se muestran al pasar el cursor.
 
 Primeros pasos
 1. Haz clic derecho en una imagen y ábrela con Imageseec, o usa Ctrl + clic.

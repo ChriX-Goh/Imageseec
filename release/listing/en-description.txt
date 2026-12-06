@@ -4,6 +4,7 @@ What's new in 2.0
 • Side-by-side comparison with an adjustable divider. Zoom and pan both images together, or lock one while you browse the other.
 • A thumbnail gallery you can scroll vertically or horizontally, with adjustable thumbnail size.
 • Improved discovery of images that load as you scroll on supported pages.
+• Hover over the main controls to see their keyboard shortcuts.
 
 Quick start
 1. Right-click an image and choose Open with Imageseec, or Ctrl-click the image.

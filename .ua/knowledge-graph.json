@@ -14,7 +14,7 @@
     ],
     "frameworks": [],
     "description": "Imageseec 是一款 Chrome Manifest V3 图片查看扩展，提供单图浏览、双图对照、自适应全览、通用懒加载触发、独立缩略图预缓存、鼠标拖拽和关闭后返回原网页当前图片位置。",
-    "analyzedAt": "2026-12-03T16:48:17.925Z",
+    "analyzedAt": "2026-12-06T06:15:55.824Z",
     "gitCommitHash": "71f4319cb9b7a55b680f302c6ef646a54624688c",
     "versionName": "2.0"
   },
@@ -24,8 +24,8 @@
     "graphFreshnessCommand": "node scripts/graph-freshness.cjs",
     "versionName": "2.0",
     "hashRefreshPending": false,
-    "chromeVersion": "2.0.1",
-    "gitCommitHashRole": "Beta baseline; sourceHash values identify the reviewed release files."
+    "chromeVersion": "2.0.2",
+    "gitCommitHashRole": "Reference commit for the original 2.0 baseline; sourceHash values identify the current release candidate files."
   },
   "nodes": [
     {
@@ -73,7 +73,7 @@
         "extension"
       ],
       "complexity": "complex",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -149,7 +149,7 @@
         "gallery"
       ],
       "complexity": "moderate",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -168,7 +168,7 @@
         "dom-simulation"
       ],
       "complexity": "simple",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -188,7 +188,7 @@
         "message-routing"
       ],
       "complexity": "moderate",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -245,14 +245,14 @@
       "type": "document",
       "name": "CHANGELOG.md",
       "filePath": "CHANGELOG.md",
-      "summary": "按正式发布版本记录面向维护者的行为、实现和权限变更。",
+      "summary": "记录面向开发者的 2.0 功能与快捷键提示更新，不替代商店用户文案。",
       "tags": [
         "documentation",
         "release",
         "changelog"
       ],
       "complexity": "simple",
-      "sourceHash": "83df419ef943e2af8d928cc9bf2c0e650f6f7a6c1bcd59c646f29d5bd4beb076",
+      "sourceHash": "bd6cc0cce510cb0ac961db66173f4fdf24d2051edd02dd382303ac2ec08e7911",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -276,7 +276,7 @@
       "type": "config",
       "name": "manifest.json",
       "filePath": "manifest.json",
-      "summary": "声明 MV3 扩展入口、权限和图标；源码候选为 2.0 b25。",
+      "summary": "声明 MV3 扩展入口、权限和图标；当前稳定候选为 2.0.2，商店显示版本为 2.0。",
       "tags": [
         "configuration",
         "manifest-v3",
@@ -285,7 +285,7 @@
         "extension"
       ],
       "complexity": "simple",
-      "sourceHash": "ef9bbb340a5538909d50b2fd78be1579d21cb6ba1c996bb6cdf9d2c37a6bd899",
+      "sourceHash": "1c1f3cc1b5de26d9cefaba39c7bd9d9fb31847ddcc35327c4d8e28d6c2e61e2b",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -358,14 +358,14 @@
       "type": "document",
       "name": "BUILDS.md",
       "filePath": "docs/BUILDS.md",
-      "summary": "记录编号测试版的范围与验收状态。",
+      "summary": "记录 2.0.2 稳定候选的文件范围、包校验值、QA 状态和所有者预览门槛。",
       "tags": [
         "release",
         "build-record",
         "verification"
       ],
       "complexity": "simple",
-      "sourceHash": "5d7ddcd550f7328ce3e6eb17f1abc07bf7054c7d1859a04c467abafa22487f92",
+      "sourceHash": "7e6c5fed5b9d183346cea86ff9b33a444415c01362bcebb7efdc73c915af6609",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -425,7 +425,7 @@
         "publishing"
       ],
       "complexity": "simple",
-      "sourceHash": "7587342e53b014ae0edf3a0c144315f0200f34c6ac4680973245225c66b678a3",
+      "sourceHash": "e7007ce1245fff5527a5f14104f7a67c7c1f02515516f74fc0a7ef982ddae2ac",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -448,7 +448,7 @@
       "type": "document",
       "name": "STATUS.zh-CN.md",
       "filePath": "docs/STATUS.zh-CN.md",
-      "summary": "记录 2.0 b17 源码候选的通用图库修复、夹具行为和未完成的安装版及多站验收。",
+      "summary": "记录 2.0.2 候选的快捷键提示、已生成包、待验收项目和发布边界。",
       "tags": [
         "status",
         "beta",
@@ -456,7 +456,7 @@
         "b15"
       ],
       "complexity": "simple",
-      "sourceHash": "c09f3d169c211e54362b5d3fa2753f3dc94ca7924a3ca28b13033ce1c46cf89d",
+      "sourceHash": "53d4403a7aa5b9fe03a0bf42afc58aaa9e223ec1f54b827570a6029abaf69032",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -486,7 +486,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "87dc31b88877d067b4747038164725db48841f7ba990ab8b8bb501367ade6a02",
+      "sourceHash": "6c8f24bb080388ba8ac16a376ac66704ddf7117f9a79d9aefe64de6fa0aad917",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -531,7 +531,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "a7d2ba8e802e59507143a8a2b9cf6318ee505c11a9789f7f260abccb9899de48",
+      "sourceHash": "3aa672c12a049a72c165a5581a06721e8d60732bd456afe165772774ebd4a1ab",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -576,7 +576,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "e19050e2b2976ec8dbaca43be951c23d58fd55205b346528778bc2e605d24b30",
+      "sourceHash": "bc5fdf43a6d7d6e6df0af983526a48c789efd32fa65317cf6eb99c1eefd7711b",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -621,7 +621,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "97f2ed99f959163f5b14a6ca68df3be656857b9d9852b9b6c6c474f92851045a",
+      "sourceHash": "d362949ef91bc774961e5d9b07686ca1e38bd0066109f315180c567d36f4ffe4",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -666,7 +666,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "81e5a70d73301b314f93d97eca77f271869dad177c1e56ba176192024cf2886b",
+      "sourceHash": "56022f8449640d2f46ee165fa98212b7cd5b51e5f034a624caf15fb2db33fe20",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -711,7 +711,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "8f525a37737ca8370e6edec4ff4f3acbed25f75a2c9a596c23ed9eda1753f951",
+      "sourceHash": "9808505d5230f81aa20c909f4a5b6221950cfa778df801aa228eeb5c5e3a1fcd",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -756,7 +756,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "db4b532716505f742a7563d355767b02914295af01a99c0258d577e90fea437c",
+      "sourceHash": "f7836e4d657fedc76d3d7f8f6fbccc84c7c261e643240cbbe8200e15c3369327",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -803,7 +803,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "c175ef8839d08f2dafd5faf60315a2bf38f96f009400e6b8717b6aac48d83a32",
+      "sourceHash": "3cf8b44d2e5759d0bcba9f6a4b2fab4b5358a6d423d291d38b8ad0dc5d56a281",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -851,7 +851,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "dc6e70a7751d1c6279fa811f4bbb75d914709ab4462c0f9c44dda972f2033544",
+      "sourceHash": "d39f6a01cf3d75e8a8dfdef2ec676fd75bc7d60dbb13d11a1c05ec3353cfbfd1",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -899,7 +899,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "c5f16e09ee11717536d193b3d58befb157a1ec3c27a7b3f97349bdfb988f8f13",
+      "sourceHash": "026df867cc6da0afc285013dad1e96e1e0254ed8183bb3c67896c2cd1d41eaaa",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -947,7 +947,7 @@
         "product-description"
       ],
       "complexity": "simple",
-      "sourceHash": "29575bf3d0aff155569e4c9d7ed7d9f8fabe76dfd1ca409cdbf50a01646e2115",
+      "sourceHash": "b18f08b8dd4a3933dd8f03d866fe0493c0e34abbea1694d9a9c290b83878c271",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1437,7 +1437,7 @@
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "46d50fc5aa5748e680da724b6deefe3bfd7e55920db8b60b18282e1dba0ea844",
+      "sourceHash": "79cda90c5779e65e760cd3c02f6ab478bebeeeeb4a04b3f2faf6a03fc7bec1fc",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2316,7 +2316,7 @@
       "type": "file",
       "name": "viewer.js",
       "filePath": "viewer.js",
-      "summary": "管理图片查看与全览，包括双向懒扫描、图库刷新、缩略图调度、预缓存、扫描中止恢复和回源。",
+      "summary": "管理单图、双图与全览查看、懒扫描、预缓存和回源，并在交互控件上提供本地化键盘提示。",
       "tags": [
         "viewer-runtime",
         "image-navigation",
@@ -2324,7 +2324,7 @@
         "overview"
       ],
       "complexity": "complex",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2552,7 +2552,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2571,7 +2571,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2590,7 +2590,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2608,7 +2608,7 @@
         "nested-scroll"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2627,7 +2627,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2646,7 +2646,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2666,7 +2666,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2685,7 +2685,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2704,7 +2704,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2716,14 +2716,14 @@
         577,
         577
       ],
-      "summary": "updateCompareControls 在 viewer.js 模块中完成对应的内部处理。",
+      "summary": "更新单双图按钮状态，并按当前可切换目标显示 1 或 2 快捷键提示。",
       "tags": [
         "viewer-runtime",
         "image-interaction",
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2735,14 +2735,14 @@
         594,
         594
       ],
-      "summary": "更新模式按钮、工具栏样式和当前模式适用的倍率名称。",
+      "summary": "更新阅览切换按钮的 G 快捷键提示、工具栏样式及阅览模式倍率控制。",
       "tags": [
         "viewer-runtime",
         "image-interaction",
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2761,7 +2761,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2780,7 +2780,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2799,7 +2799,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2818,7 +2818,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2837,7 +2837,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2856,7 +2856,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2875,7 +2875,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2887,14 +2887,14 @@
         734,
         734
       ],
-      "summary": "updateFullscreenLabel 在 viewer.js 模块中完成对应的内部处理。",
+      "summary": "根据全屏状态更新按钮状态和 F 快捷键提示。",
       "tags": [
         "viewer-runtime",
         "image-interaction",
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2913,7 +2913,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2932,7 +2932,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2944,14 +2944,14 @@
         760,
         760
       ],
-      "summary": "刷新本地化控件并保留当前图片或全览模式。",
+      "summary": "刷新本地化控件标签与快捷键提示，同时保留当前图片或全览模式。",
       "tags": [
         "viewer-runtime",
         "image-interaction",
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2970,7 +2970,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2989,7 +2989,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3008,7 +3008,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3027,7 +3027,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3046,7 +3046,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3065,7 +3065,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3084,7 +3084,7 @@
         "cache-invalidation"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3103,7 +3103,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3122,7 +3122,7 @@
         "bounded-queue"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3141,7 +3141,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3160,7 +3160,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3180,7 +3180,7 @@
         "refresh-throttle"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3200,7 +3200,7 @@
         "viewer-runtime"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3221,7 +3221,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3242,7 +3242,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3261,7 +3261,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3280,7 +3280,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3299,7 +3299,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3318,7 +3318,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3337,7 +3337,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3356,7 +3356,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3375,7 +3375,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3394,7 +3394,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3413,7 +3413,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3432,7 +3432,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3451,7 +3451,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3470,7 +3470,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3509,7 +3509,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3529,7 +3529,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3548,7 +3548,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3567,7 +3567,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3586,7 +3586,7 @@
         "anchor-restoration"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3605,7 +3605,7 @@
         "state-management"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3680,7 +3680,7 @@
         "page-style"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3700,7 +3700,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3719,7 +3719,7 @@
         "automatic-cache"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3739,7 +3739,7 @@
         "lazy-scanning"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3758,7 +3758,7 @@
         "bounds"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3777,7 +3777,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3796,7 +3796,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3834,7 +3834,7 @@
         "layout"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3853,7 +3853,7 @@
         "cache"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3928,7 +3928,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3946,7 +3946,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3964,7 +3964,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -3984,7 +3984,7 @@
         "overview-interaction"
       ],
       "complexity": "complex",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4003,7 +4003,7 @@
         "geometry"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4022,7 +4022,7 @@
         "input"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4040,7 +4040,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4058,7 +4058,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4076,7 +4076,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4094,7 +4094,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4112,7 +4112,7 @@
         "交互"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4133,7 +4133,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4152,7 +4152,7 @@
         "controls"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4224,7 +4224,7 @@
         "placeholder"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4262,7 +4262,7 @@
         "retry"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4297,7 +4297,7 @@
         "source-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4316,7 +4316,7 @@
         "lazy-scanning"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4335,7 +4335,7 @@
         "slot-attempts"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4354,7 +4354,7 @@
         "identity"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4373,7 +4373,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4392,7 +4392,7 @@
         "scoped-image"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4411,7 +4411,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4430,7 +4430,7 @@
         "identity"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4449,7 +4449,7 @@
         "aria"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4468,7 +4468,7 @@
         "gallery-scope"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4487,7 +4487,7 @@
         "scan-scheduling"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4541,7 +4541,7 @@
         "pending-slots"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4560,7 +4560,7 @@
         "preload"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4578,7 +4578,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4596,7 +4596,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4614,7 +4614,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4632,7 +4632,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4650,7 +4650,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4668,7 +4668,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4686,7 +4686,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4704,7 +4704,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4722,7 +4722,7 @@
         "overview-interaction"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4914,7 +4914,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4932,7 +4932,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4950,7 +4950,7 @@
         "scan-state"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4968,7 +4968,7 @@
         "cleanup"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -4986,7 +4986,7 @@
         "scan-resume"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5043,7 +5043,7 @@
         "performance"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5062,7 +5062,7 @@
         "lazy-loading"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5081,7 +5081,7 @@
         "bounded-concurrency"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5100,7 +5100,7 @@
         "decode"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5119,7 +5119,7 @@
         "decode"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5138,7 +5138,7 @@
         "retry"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5157,7 +5157,7 @@
         "cancellation"
       ],
       "complexity": "simple",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5553,7 +5553,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5571,7 +5571,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5589,7 +5589,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5607,7 +5607,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5625,7 +5625,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5643,7 +5643,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5661,7 +5661,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5679,7 +5679,7 @@
         "source-refresh"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5774,7 +5774,7 @@
         "gallery-order"
       ],
       "complexity": "moderate",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5793,7 +5793,7 @@
         "all-hit-fast-path"
       ],
       "complexity": "simple",
-      "sourceHash": "451a7e3583c658aebf2e942f83f6e6000e133cf5a013be6779b6d7aeef4dcb2c",
+      "sourceHash": "8dc2de2352b8fa2b755919a5a72b14858fb4f875617c9f11e0cf7886bb2d4b22",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5852,7 +5852,7 @@
         "dirty-layout-gate"
       ],
       "complexity": "moderate",
-      "sourceHash": "385157ec9bdf764add10034063493b59df55c172eb0a0bc24b8f3ba3d42d0c05",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -5870,6 +5870,26 @@
       ],
       "complexity": "moderate",
       "sourceHash": "a42871c63f208efa5f356df5f35621635c77b6483eaa8db51277d9aa993166e3",
+      "sourceHashAlgorithm": "sha256-utf8-lf"
+    },
+    {
+      "id": "function:viewer.js:setShortcutHint",
+      "type": "function",
+      "name": "setShortcutHint",
+      "filePath": "viewer.js",
+      "lineRange": [
+        410,
+        419
+      ],
+      "summary": "统一设置本地化快捷键提示、aria-keyshortcuts 声明及悬停/聚焦提示属性。",
+      "tags": [
+        "viewer-runtime",
+        "keyboard",
+        "accessibility",
+        "localization"
+      ],
+      "complexity": "simple",
+      "sourceHash": "3646f3a6c90d1d6de19e7ef2ffdf4a683301fbdb8840e74850a390e06fe056bf",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     }
   ],
@@ -12410,6 +12430,46 @@
       "direction": "forward",
       "weight": 1,
       "description": "通过公开的通用验证记录解释覆盖范围。"
+    },
+    {
+      "source": "file:viewer.js",
+      "target": "function:viewer.js:setShortcutHint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1,
+      "description": "源码文件包含快捷键提示更新函数。"
+    },
+    {
+      "source": "function:viewer.js:updateCompareControls",
+      "target": "function:viewer.js:setShortcutHint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "统一写入本地化悬停提示和快捷键语义。"
+    },
+    {
+      "source": "function:viewer.js:updateOverviewButton",
+      "target": "function:viewer.js:setShortcutHint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "统一写入本地化悬停提示和快捷键语义。"
+    },
+    {
+      "source": "function:viewer.js:updateFullscreenLabel",
+      "target": "function:viewer.js:setShortcutHint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "统一写入本地化悬停提示和快捷键语义。"
+    },
+    {
+      "source": "function:viewer.js:refreshLanguage",
+      "target": "function:viewer.js:setShortcutHint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "统一写入本地化悬停提示和快捷键语义。"
     }
   ],
   "layers": [
