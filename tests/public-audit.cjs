@@ -14,7 +14,13 @@ const reviewedStoreScreenshots = new Set([
   'release/assets/promo-small-440x280.png',
   'release/assets/promo-marquee-1400x560.png',
   'release/assets/store-screenshot-03-compare-1280x800.png',
-  'release/assets/store-screenshot-04-overview-1280x800.png'
+  'release/assets/store-screenshot-04-overview-1280x800.png',
+  'release/assets/promo-small-v5-440x280.jpg',
+  'release/assets/promo-marquee-v5-1400x560.jpg',
+  'release/assets/store-screenshot-01-viewer-v5-1280x800.jpg',
+  'release/assets/store-screenshot-02-compare-v5-1280x800.jpg',
+  'release/assets/store-screenshot-03-overview-v5-1280x800.jpg',
+  'release/assets/store-screenshot-04-settings-v5-1280x800.jpg'
 ]);
 const rules = [
   ['absolute local path', /\b[A-Za-z]:[\\/](?:Users|Documents|MyBrowser|Program Files)\b|\/(?:Users|home)\/[^/\s]+\//],

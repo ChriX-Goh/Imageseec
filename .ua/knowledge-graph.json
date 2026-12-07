@@ -358,14 +358,14 @@
       "type": "document",
       "name": "BUILDS.md",
       "filePath": "docs/BUILDS.md",
-      "summary": "记录 2.0.2 稳定候选的文件范围、包校验值、QA 状态和所有者预览门槛。",
+      "summary": "记录 2.0.2 稳定候选的文件范围、SHA-256、运行时包逐文件核验和商店同步状态。",
       "tags": [
         "release",
         "build-record",
         "verification"
       ],
       "complexity": "simple",
-      "sourceHash": "7e6c5fed5b9d183346cea86ff9b33a444415c01362bcebb7efdc73c915af6609",
+      "sourceHash": "de2020635d67d132b1357e13be8a441a35a7898bf11f62c86736db193bf3663b",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -464,14 +464,14 @@
       "type": "document",
       "name": "STORE-LISTING.md",
       "filePath": "docs/STORE-LISTING.md",
-      "summary": "映射商店的简短说明、各语种详情、更新亮点、上手步骤和审核字段。",
+      "summary": "映射商店简介、11 种本地化详情、更新亮点、上手步骤、审核字段及现行宣传截图。",
       "tags": [
         "store-listing",
         "permissions",
         "privacy"
       ],
       "complexity": "moderate",
-      "sourceHash": "48636ad7cad6cc0a714428800cd4f3d9ed7e48a4a836aacaeb6d6a663b63371d",
+      "sourceHash": "0bf2798194d5ea8c8d6ca64094d4b3f1c229af0311a4cb8cef8ee207be68ea53",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1415,14 +1415,14 @@
       "type": "file",
       "name": "prepare.cjs",
       "filePath": "release/prepare.cjs",
-      "summary": "Generates localized listing text and the privacy mirror, syncs the store icon, and validates authored promotional assets without overwriting them.",
+      "summary": "导出 11 种本地化标题和摘要，生成隐私页镜像，同步商店图标并校验宣传图片尺寸，无需外部图像库。",
       "tags": [
         "release-preparation",
         "localization",
         "privacy-document"
       ],
       "complexity": "simple",
-      "sourceHash": "3cde04caffb98fa3c2ce15d4099c61f0c9a62a3c827b5adb63167c2922b7df1a",
+      "sourceHash": "1d82f80981e07d0a86c066b92016fb75eb87a1731669f2f4c635b55e41452811",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -1430,14 +1430,14 @@
       "type": "document",
       "name": "README.md",
       "filePath": "release/README.md",
-      "summary": "Documents localized listing files, the v4 real-page promotional composites, genuine Imageseec viewer capture, and the release privacy boundary.",
+      "summary": "记录 2.0 商店素材、四张实际扩展截图、通用图库素材及隐私边界。",
       "tags": [
         "documentation",
         "release-assets",
         "privacy-scope"
       ],
       "complexity": "simple",
-      "sourceHash": "79c85a870cd63b29c577827d45563063eb97ff60758e5d123b6f4ae83ca4ae40",
+      "sourceHash": "02a72dd1bb37c0642e2cb5ea79a74c0e97f82590fcb2b1cc44d815c7750505d3",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {
@@ -2286,14 +2286,14 @@
       "type": "file",
       "name": "public-audit.cjs",
       "filePath": "tests/public-audit.cjs",
-      "summary": "审查公开源码和明确允许的品牌素材，排除隐私、开发网址和未经审查的截图。",
+      "summary": "审查公开源码和已目视复核的品牌、商店素材白名单，排除隐私、开发网址和未经审查的截图。",
       "tags": [
         "privacy-audit",
         "source-review",
         "release-safety"
       ],
       "complexity": "simple",
-      "sourceHash": "d743ad058390e1f3a99d494975ab53139f831edd6e1740b1d26a3382a4dd8dcd",
+      "sourceHash": "ce4ff6925e1a6ad023ab0ab963724052dcb634fe021fe77bafd5c62861446977",
       "sourceHashAlgorithm": "sha256-utf8-lf"
     },
     {

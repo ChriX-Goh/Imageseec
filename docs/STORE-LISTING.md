@@ -33,4 +33,4 @@ Data disclosures must be completed against the final audited package, consistent
 
 ## Screenshots
 
-The desktop screenshots show the image viewer, settings tabs, side-by-side comparison, and masonry overview. All four were captured from the 2.0 viewer using synthetic artwork.
+The current desktop set has four 1280 × 800 JPEG images captured from the unpacked 2.0.2 extension: single-image view, side-by-side comparison, masonry overview, and settings. The promotional tiles pair the real extension UI with an original generic gallery and generated images of varied proportions. They contain no site URL or third-party identity. A scrolled overview capture was omitted because its floating toolbar overlapped content.

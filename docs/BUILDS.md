@@ -4,7 +4,7 @@
 
 Chrome version `2.0.2`, displayed as **2.0**. The release candidate is based on b26, adds visible hover hints and accessible shortcut declarations to keyboard-driven viewer controls, and includes refreshed store graphics and 11 localized store listings. Exact-package verification and owner preview precede production submission. Browser fixture and live-site evidence are recorded separately in [verification status](STATUS.zh-CN.md).
 
-Package: `Imageseec-v2.0.zip`, 32 files, 135,191 bytes. SHA-256: `69216397b2813181d9cc34f876231e8f6891a240b8af80f8f0d0f779872eb840`. This candidate has not been uploaded to the Chrome Web Store or submitted for review; owner preview is pending.
+Package: `Imageseec-v2.0.zip`, manifest `2.0.2`, 32 files, 135,795 bytes. SHA-256: `f2f08cb5a9f4bd5e688d13966c98b56b7888a7bb78390b96d380ba8d8b079e65`. ZIP contents were checked against the runtime allowlist and every packaged file was byte-compared with the source. The package is prepared for the 2.0 Chrome Web Store draft; review status is recorded separately after dashboard synchronization.
 
 ## Beta builds
 
